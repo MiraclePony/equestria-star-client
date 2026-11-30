@@ -69,8 +69,8 @@ public partial class RunStaticMapBakeTests : SceneTree
             var data = new HexCellData { CellName = dto.CellName, CellNameText = dto.CellNameText, CellCode = dto.CellCode };
             return OrigamiArtCatalog.Resolve(data) != null;
         });
-        Assert(resolved == 64, $"原版专属美术匹配应为 64，实际 {resolved}");
-        Assert(cells.Count - resolved == 74, "其余 74 格应使用原版基础纸板视觉");
+        Assert(resolved == 67, $"专属美术匹配应为 67（含已补齐的水晶集市/高档场所/宴会厅），实际 {resolved}");
+        Assert(cells.Count - resolved == 71, "其余 71 格应使用原版基础纸板视觉");
     }
 
     private void TestStaticScene()

@@ -339,8 +339,8 @@ public partial class RunGameMapTests : SceneTree
         AssertEqual(townHallEntry.AssetId, "town-hall", "cellName 的匹配优先级应高于 cellNameText");
         AssertTrue(catalog.TryResolve("未知名称", "时装店", out var fashionEntry), "cellName 未匹配时应回退 cellNameText");
         AssertEqual(fashionEntry.AssetId, "fashion-shop", "cellNameText 应匹配时装店素材");
-        AssertTrue(catalog.TryResolve("水晶集市", "水晶集市", out var crystalMarketEntry), "候选素材也应保留结构化映射");
-        AssertFalse(crystalMarketEntry.Enabled, "水晶集市候选素材本阶段不得启用");
+        AssertTrue(catalog.TryResolve("水晶集市", "水晶集市", out var crystalMarketEntry), "水晶集市应保留结构化映射");
+        AssertTrue(crystalMarketEntry.Enabled, "水晶集市精模已定稿并正式启用");
         AssertEqual(catalog.EntryCount, 44, "当前项目映射应覆盖全部 44 组折纸素材");
         var expectedTerrainMappings = new Dictionary<string, string>(StringComparer.Ordinal)
         {
@@ -383,11 +383,11 @@ public partial class RunGameMapTests : SceneTree
 
         AssertEqual(result.CellCount, 138, "美术替换后仍应生成 138 个逻辑格子");
         AssertEqual(result.EdgeCount, 385, "美术替换后仍应保留 385 条边");
-        AssertEqual(builder.DedicatedVisualCellCount, 64, "正式地标素材应精确应用到 64 个格子");
-        AssertEqual(builder.GenericTerrainCellCount, 74, "其余 74 个格子应使用所属板块的通用地形");
+        AssertEqual(builder.DedicatedVisualCellCount, 67, "正式地标素材应精确应用到 67 个格子（含水晶集市/高档场所/宴会厅）");
+        AssertEqual(builder.GenericTerrainCellCount, 71, "其余 71 个格子应使用所属板块的通用地形");
         AssertEqual(builder.FallbackVisualCellCount, 0, "资源完整时不应出现程序化六边形兜底");
         AssertEqual(builder.AppliedVisualCellCount, 138, "全部 138 个格子都应获得美术视觉");
-        AssertEqual(builder.CachedVisualSceneCount, 41, "运行时应缓存 35 种地标和 6 种通用地形场景");
+        AssertEqual(builder.CachedVisualSceneCount, 44, "运行时应缓存 38 种地标和 6 种通用地形场景");
         AssertTrue(builder.CellsByCode.Values.All(cell => cell.UsesCustomVisual), "正常情况下所有格子都应使用自定义美术视觉");
 
         foreach (var code in new[] { "A10", "A16", "A2", "B24" })
@@ -395,22 +395,22 @@ public partial class RunGameMapTests : SceneTree
             AssertTrue(builder.CellsByCode[code].UsesCustomVisual, $"代表性地标 {code} 应使用折纸素材");
         }
 
-        var candidateTerrainByCode = new Dictionary<string, string>(StringComparer.Ordinal)
+        var newlyEnabledByCode = new Dictionary<string, string>(StringComparer.Ordinal)
         {
-            ["C9"] = "crystal-ground",
-            ["E2"] = "grass-light",
-            ["F3"] = "stone"
+            ["C9"] = "crystal-market",
+            ["E2"] = "hotel-candidate",
+            ["F3"] = "banquet-candidate"
         };
-        foreach (var pair in candidateTerrainByCode)
+        foreach (var pair in newlyEnabledByCode)
         {
             var code = pair.Key;
-            var candidateCell = builder.CellsByCode[code];
-            AssertTrue(candidateCell.UsesCustomVisual, $"候选格子 {code} 应回退所属板块通用地形");
+            var cell = builder.CellsByCode[code];
+            AssertTrue(cell.UsesCustomVisual, $"已补齐地标 {code} 应启用专属 3D 折纸素材");
             AssertTrue(
-                candidateCell.CustomVisualScene?.ResourcePath.Contains($"/{pair.Value}/", StringComparison.Ordinal) == true,
-                $"候选格子 {code} 应使用 {pair.Value}，不得启用候选地标"
+                cell.CustomVisualScene?.ResourcePath.Contains($"/{pair.Value}/", StringComparison.Ordinal) == true,
+                $"已补齐地标 {code} 应使用 {pair.Value}"
             );
-            AssertFalse(candidateCell.GetNode<MeshInstance3D>("VisualRoot/BaseMesh").Visible, $"候选格子 {code} 不应显示旧程序化六边形");
+            AssertFalse(cell.GetNode<MeshInstance3D>("VisualRoot/BaseMesh").Visible, $"已补齐地标 {code} 不应显示旧程序化六边形");
         }
 
         var ordinaryCell = builder.CellsByCode.Values.First(cell => cell.Data?.CellName == "普通格");
@@ -421,7 +421,7 @@ public partial class RunGameMapTests : SceneTree
         var genericCells = builder.CellsByCode.Values
             .Where(cell => cell.CustomVisualMaterialOverride != null)
             .ToList();
-        AssertEqual(genericCells.Count, 74, "应有 74 个格子使用板块色通用地形");
+        AssertEqual(genericCells.Count, 71, "应有 71 个格子使用板块色通用地形");
         AssertEqual(genericCells.Select(cell => cell.Data?.BoardCode).Distinct().Count(), 12, "通用地形应覆盖 A-L 全部板块");
         foreach (var cell in genericCells)
         {

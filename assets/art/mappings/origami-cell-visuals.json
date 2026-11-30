@@ -495,7 +495,7 @@
       "displayName": "水晶集市",
       "aliases": [],
       "scenePath": "res://scenes/game/map/visuals/origami/crystal-market/OrigamiCellVisual.tscn",
-      "enabled": false,
+      "enabled": true,
       "rotationYDegrees": 30,
       "scale": 1,
       "tokenOffsetX": 0,
@@ -507,7 +507,7 @@
       "displayName": "高档场所",
       "aliases": [],
       "scenePath": "res://scenes/game/map/visuals/origami/hotel-candidate/OrigamiCellVisual.tscn",
-      "enabled": false,
+      "enabled": true,
       "rotationYDegrees": 30,
       "scale": 1,
       "tokenOffsetX": 0,
@@ -519,7 +519,7 @@
       "displayName": "宴会厅",
       "aliases": [],
       "scenePath": "res://scenes/game/map/visuals/origami/banquet-candidate/OrigamiCellVisual.tscn",
-      "enabled": false,
+      "enabled": true,
       "rotationYDegrees": 30,
       "scale": 1,
       "tokenOffsetX": 0,
@@ -600,4 +600,3 @@
     }
   ]
 }
-

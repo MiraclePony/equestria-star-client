@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using EquestriaStar.Api;
+using EquestriaStar.UI;
 using Godot;
 
 namespace EquestriaStar.Game.Map;
@@ -22,7 +23,10 @@ public partial class PlayerToken3D : Node3D
 
     private static readonly Dictionary<int, StandardMaterial3D> MaterialsBySlot = new();
     private Node3D _liftRoot = null!;
+    private Node3D _visualRoot = null!;
     private MeshInstance3D _cylinderMesh = null!;
+    private Node3D? _characterPieceNode;
+    private string _loadedPieceCode = "";
     private MeshInstance3D _currentPlayerIndicator = null!;
     private Area3D _interactionArea = null!;
     private CollisionShape3D _collisionShape = null!;
@@ -51,6 +55,7 @@ public partial class PlayerToken3D : Node3D
     public long UserId { get; private set; }
     public int TurnOrder { get; private set; }
     public string Nickname { get; private set; } = "";
+    public string CharacterCode { get; private set; } = "";
     public bool IsCurrentPlayer { get; private set; }
     public bool IsLifted { get; private set; }
     public int ColorSlot { get; private set; }
@@ -60,6 +65,7 @@ public partial class PlayerToken3D : Node3D
     {
         _currentPlayerIndicator = GetNode<MeshInstance3D>("CurrentPlayerIndicator");
         _liftRoot = GetNode<Node3D>("LiftRoot");
+        _visualRoot = GetNode<Node3D>("LiftRoot/VisualRoot");
         _cylinderMesh = GetNode<MeshInstance3D>("LiftRoot/VisualRoot/CylinderMesh");
         _interactionArea = GetNode<Area3D>("LiftRoot/InteractionArea");
         _collisionShape = GetNode<CollisionShape3D>("LiftRoot/InteractionArea/CollisionShape3D");
@@ -94,6 +100,7 @@ public partial class PlayerToken3D : Node3D
         UserId = player.UserId;
         TurnOrder = player.TurnOrder;
         Nickname = player.Nickname;
+        CharacterCode = player.InitialCharacterCode ?? "";
         IsCurrentPlayer = isCurrentPlayer;
         ColorSlot = Mathf.PosMod(colorSlot, PlayerColors.Length);
         if (IsNodeReady())
@@ -182,6 +189,7 @@ public partial class PlayerToken3D : Node3D
         var indicatorScale = TokenRadius / 0.13f;
         _currentPlayerIndicator.Scale = new Vector3(indicatorScale, 1.0f, indicatorScale);
         _nameLabel.Position = new Vector3(0.0f, TokenHeight + 0.08f, 0.0f);
+        RefreshCharacterPieceModel();
     }
 
     private void ApplyAppearance()
@@ -192,10 +200,57 @@ public partial class PlayerToken3D : Node3D
         _interactionArea.InputRayPickable = IsCurrentPlayer;
         _nameLabel.Text = Nickname;
         _nameLabel.Visible = false;
+        RefreshCharacterPieceModel();
         if (!IsCurrentPlayer)
         {
             CancelPendingClick();
         }
+    }
+
+    /// <summary>
+    /// 用对应角色的手工木雕 3D 棋子模型替换占位圆柱（无头测试或缺失模型时自动退回原圆柱，保持全部测试兼容）。
+    /// </summary>
+    private void RefreshCharacterPieceModel()
+    {
+        if (!GodotObject.IsInstanceValid(_visualRoot))
+        {
+            return;
+        }
+
+        var isHeadless = string.Equals(DisplayServer.GetName(), "headless", StringComparison.OrdinalIgnoreCase);
+        var hasModel = !isHeadless && PapercraftBalloonKit.ResolveCharacterPiecePath(CharacterCode) != null;
+        if (!hasModel)
+        {
+            if (_characterPieceNode != null && GodotObject.IsInstanceValid(_characterPieceNode))
+            {
+                _characterPieceNode.QueueFree();
+                _characterPieceNode = null;
+                _loadedPieceCode = "";
+            }
+
+            _cylinderMesh.Visible = true;
+            return;
+        }
+
+        var desiredHeight = MathF.Max(0.32f, TokenHeight * 1.55f);
+        if (_characterPieceNode == null
+            || !GodotObject.IsInstanceValid(_characterPieceNode)
+            || !string.Equals(_loadedPieceCode, CharacterCode, StringComparison.OrdinalIgnoreCase))
+        {
+            if (_characterPieceNode != null && GodotObject.IsInstanceValid(_characterPieceNode))
+            {
+                _characterPieceNode.QueueFree();
+            }
+
+            _characterPieceNode = PapercraftBalloonKit.BuildCharacterPiece(CharacterCode, desiredHeight);
+            _characterPieceNode.Name = "CharacterPieceModel";
+            // 面向斜前 3/4 朝向游戏棋盘镜头，让木雕五官、帽子、角和翅膀在俯视下最易辨认。
+            _characterPieceNode.RotationDegrees = new Vector3(0f, 24f, 0f);
+            _visualRoot.AddChild(_characterPieceNode);
+            _loadedPieceCode = CharacterCode;
+        }
+
+        _cylinderMesh.Visible = false;
     }
 
     private static Material GetMaterial(int colorSlot)

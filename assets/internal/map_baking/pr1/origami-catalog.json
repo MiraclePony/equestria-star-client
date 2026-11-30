@@ -1447,8 +1447,8 @@
           "source": "交付/地块/友谊学院/01_地块.blend",
           "sourceSha256": "e24d94e334ea73abf8dbe38c7722bfb86c7686e6b0f520ef6675b5529bf305c1",
           "path": "res://assets/art/models/origami/friendship-school/terrain.glb",
-          "sha256": "52e006147dd765e70da5428dbcae80a5a566e2dc88f0451ac66029f169a8d482",
-          "bytes": 13504,
+          "sha256": "3106157896567073e98726783c7145a6a3245d5103bbe5b66652f44a27d1286f",
+          "bytes": 5080,
           "assemblyOffsetBlender": [
             0.0,
             0.0,
@@ -1457,12 +1457,12 @@
           "boundsBlender": {
             "min": [
               -1.0,
-              -0.8660253882408142,
-              -0.20000000298023224
+              -0.8660254,
+              -0.2
             ],
             "max": [
               1.0,
-              0.8660253882408142,
+              0.8660254,
               0.0
             ]
           },
@@ -1473,52 +1473,52 @@
           "source": "交付/地块/友谊学院/02_建筑.blend",
           "sourceSha256": "91c1e05c921ba0f767ea90b3104b302efca66a42d8405005389ac87937583931",
           "path": "res://assets/art/models/origami/friendship-school/building.glb",
-          "sha256": "edcd60caae338d0c58574ac354f330b7a07b15cbd28cb81b9fcaa4405e8526bf",
-          "bytes": 2592364,
+          "sha256": "ed9568aaf67c092661b024915f4da7abeae2868de4104b7484134298a1a5eb6e",
+          "bytes": 63804,
           "assemblyOffsetBlender": [
-            0.025696396827697754,
-            0.06545543670654297,
+            0.0,
+            0.0,
             0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.5727728605270386,
-              -0.3294171690940857,
+              -0.7882535606622696,
+              -0.3189999982714653,
               0.0
             ],
             "max": [
-              0.6241656541824341,
-              0.46032804250717163,
-              1.537500023841858
+              0.7482535392045975,
+              0.8800000250339508,
+              1.2700000256299973
             ]
           },
-          "meshObjects": 2,
+          "meshObjects": 24,
           "decalMaterials": []
         },
         "decoration": {
           "source": "交付/地块/友谊学院/03_装饰.blend",
           "sourceSha256": "0007b1d34c23cd3642a913d13aa36c7b33bdbbce8ed8b7a4ff6ef13f4ad4d076",
           "path": "res://assets/art/models/origami/friendship-school/decoration.glb",
-          "sha256": "ade3d9422a439816f696116171c765b33e20e4280c7a9ece3d47dfd8ce1fc45d",
-          "bytes": 704468,
+          "sha256": "2820604463bd5da42cea1ec8a78feecab8f3a60f5d6af1e17c18eaaeadc314af",
+          "bytes": 99112,
           "assemblyOffsetBlender": [
-            0.01365545392036438,
-            0.006151944398880005,
+            0.0,
+            0.0,
             0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.7038828134536743,
-              -0.7132678627967834,
-              0.0
+              -0.9480000138282776,
+              -0.820992112159729,
+              0.0020000000949949026
             ],
             "max": [
-              0.7311937212944031,
-              0.7255717515945435,
-              1.3899999856948853
+              0.9480000138282776,
+              0.820992112159729,
+              1.39750000461936
             ]
           },
-          "meshObjects": 5,
+          "meshObjects": 48,
           "decalMaterials": []
         }
       }
@@ -1718,8 +1718,8 @@
           "source": "交付/地块/水晶城堡/01_地块.blend",
           "sourceSha256": "87aaf059e7370cca2c5edcee1537602e65ee49cc366ed4ca399ddb6d503542d9",
           "path": "res://assets/art/models/origami/crystal-castle/terrain.glb",
-          "sha256": "3eb12051d81f45394b810135d0ad38b217d0b7d5ba8ca11a4887940077b7bd00",
-          "bytes": 13540,
+          "sha256": "842207f87f6f3869a981fd24e74c715178875c3e9fcf0929aa7c55d1b312370e",
+          "bytes": 5076,
           "assemblyOffsetBlender": [
             0.0,
             0.0,
@@ -1728,12 +1728,12 @@
           "boundsBlender": {
             "min": [
               -1.0,
-              -0.8660253882408142,
-              -0.20000000298023224
+              -0.8660254,
+              -0.2
             ],
             "max": [
               1.0,
-              0.8660253882408142,
+              0.8660254,
               0.0
             ]
           },
@@ -1744,52 +1744,52 @@
           "source": "交付/地块/水晶城堡/02_建筑.blend",
           "sourceSha256": "213696f10631be66c561416e74d55035b87fb62b3e4445bc4b7aa1b4f4ab861a",
           "path": "res://assets/art/models/origami/crystal-castle/building.glb",
-          "sha256": "a47bf0e05c72599d2072dd3a674f6c398d8a21c03e4414d4923cd765c3a5feab",
-          "bytes": 2262348,
+          "sha256": "5ab743c5fe829640e00473add34030b57ac2cda3928a991a658d54a32b495136",
+          "bytes": 161152,
           "assemblyOffsetBlender": [
-            -0.004999995231628418,
-            0.0765647292137146,
+            0.0,
+            0.0,
             0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.6753000020980835,
-              -0.3052999973297119,
+              -0.7195929288864136,
+              -0.375,
               0.0
             ],
             "max": [
-              0.6653000116348267,
-              0.4584294557571411,
-              1.9900000095367432
+              0.7250000238418579,
+              0.4350000023841858,
+              1.5800000429153442
             ]
           },
-          "meshObjects": 1,
+          "meshObjects": 78,
           "decalMaterials": []
         },
         "decoration": {
           "source": "交付/地块/水晶城堡/03_装饰.blend",
           "sourceSha256": "fb4953e464b4d48373f3807418128f0f684ac155d4681995f2754d0f1dca1cd1",
           "path": "res://assets/art/models/origami/crystal-castle/decoration.glb",
-          "sha256": "1d5a29cb797dfd0557d5d1297f9750ee639f004e8e43365b81278b0d5c4ac802",
-          "bytes": 26552,
+          "sha256": "5cb616ba90930e62247696f7ddee6b8c6dd959550dacdc092129d41e1d45e2f4",
+          "bytes": 68328,
           "assemblyOffsetBlender": [
-            -0.009999990463256836,
-            -0.08749997615814209,
+            0.0,
+            0.0,
             0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.7599999904632568,
-              -0.8500000238418579,
-              0.0
+              -0.9480000138282776,
+              -0.820992112159729,
+              0.0020000000949949026
             ],
             "max": [
-              0.7400000095367432,
-              0.6750000715255737,
-              0.36000001430511475
+              0.9480000138282776,
+              0.820992112159729,
+              1.1950000077486038
             ]
           },
-          "meshObjects": 1,
+          "meshObjects": 30,
           "decalMaterials": []
         }
       }
@@ -1808,8 +1808,8 @@
           "source": "交付/地块/水晶帝国/01_地块.blend",
           "sourceSha256": "dbf85f9a0ce80ae67c9ec4621dbbf7d741c4c2f4b6de720a7b6b8e106cf3cda4",
           "path": "res://assets/art/models/origami/crystal-empire/terrain.glb",
-          "sha256": "8a17c109849444445fdaa544b34305288c3429f76714577dedf8893e5fae36cf",
-          "bytes": 13540,
+          "sha256": "063472d0e4a85047bd88c7ee78636cc6ec75f70ebaabcdcd0f7f2bfd0409b2c7",
+          "bytes": 5076,
           "assemblyOffsetBlender": [
             0.0,
             0.0,
@@ -1818,12 +1818,12 @@
           "boundsBlender": {
             "min": [
               -1.0,
-              -0.8660253882408142,
-              -0.20000000298023224
+              -0.8660254,
+              -0.2
             ],
             "max": [
               1.0,
-              0.8660253882408142,
+              0.8660254,
               0.0
             ]
           },
@@ -1834,8 +1834,8 @@
           "source": "交付/地块/水晶帝国/02_建筑.blend",
           "sourceSha256": "4d989b79d6bc39babb560106fd0d8494e8046cf49b5399a9e00f455d69a7b1d0",
           "path": "res://assets/art/models/origami/crystal-empire/building.glb",
-          "sha256": "c4065ce81d1a6f274a5a228fd1ae4fa2915957689a9a1476ce7643dee71b856d",
-          "bytes": 1403748,
+          "sha256": "9a7eff7f107903169bcaed48d0c33b5f3c8f198e0f62adf7b1cc13ad5c795962",
+          "bytes": 105128,
           "assemblyOffsetBlender": [
             0.0,
             0.0,
@@ -1843,25 +1843,25 @@
           ],
           "boundsBlender": {
             "min": [
-              -0.7907596230506897,
-              -0.7803000211715698,
-              0.0
+              -0.7292375564575195,
+              -0.8144399709999561,
+              0.01000000536441803
             ],
             "max": [
-              0.7907596230506897,
-              0.7803000211715698,
-              0.9551999568939209
+              0.7292375564575195,
+              0.8156999722123146,
+              1.1199999898672104
             ]
           },
-          "meshObjects": 1,
+          "meshObjects": 51,
           "decalMaterials": []
         },
         "decoration": {
           "source": "交付/地块/水晶帝国/03_装饰.blend",
           "sourceSha256": "b874ee3c3e2b20610c5359257847969ac05914bfacb89bf4d70f86aa2d980747",
           "path": "res://assets/art/models/origami/crystal-empire/decoration.glb",
-          "sha256": "eb1e8b81c9706410413f1a8964cb347a566d1b7120b3cd422d28bc1e5d2a59a6",
-          "bytes": 409080,
+          "sha256": "1edd2d03b4df2f816a8f1420e082178564f8ff62a795a0279251bbf8ea4bab9f",
+          "bytes": 138240,
           "assemblyOffsetBlender": [
             0.0,
             0.0,
@@ -1869,17 +1869,17 @@
           ],
           "boundsBlender": {
             "min": [
-              -0.8759999871253967,
-              -0.8600000143051147,
-              0.0
+              -0.9480000138282776,
+              -0.820992112159729,
+              0.0020000000949949026
             ],
             "max": [
-              0.8759999871253967,
-              0.8600000143051147,
-              0.20399999618530273
+              0.9480000138282776,
+              0.820992112159729,
+              1.3399999886751175
             ]
           },
-          "meshObjects": 2,
+          "meshObjects": 69,
           "decalMaterials": []
         }
       }
@@ -1892,15 +1892,15 @@
         "水晶集市",
         "CrystalMarket"
       ],
-      "status": "candidate",
+      "status": "visual-review-pending",
       "sourceReadme": "交付/地块/水晶集市_候选方案/README.md",
       "components": {
         "terrain": {
           "source": "交付/地块/水晶集市_候选方案/01_地块.blend",
           "sourceSha256": "9242604bf11b422b26a067b098241df21790866f698d19025f274427cf423447",
           "path": "res://assets/art/models/origami/crystal-market/terrain.glb",
-          "sha256": "21cfd2619573a9d50b9b8c6f4be46ac8575384e64a5db22e78eace9ccfb39f66",
-          "bytes": 13640,
+          "sha256": "cc2233006cd4eec2a24c8eda14636c6b69987466fc5be6f0ef165e681d27cdac",
+          "bytes": 13160,
           "assemblyOffsetBlender": [
             0.0,
             0.0,
@@ -1909,13 +1909,13 @@
           "boundsBlender": {
             "min": [
               -1.0,
-              -0.8660253882408142,
-              -0.20000000298023224
+              -0.866,
+              -0.2
             ],
             "max": [
               1.0,
-              0.8660253882408142,
-              0.0
+              0.866,
+              0.01
             ]
           },
           "meshObjects": 1,
@@ -1925,8 +1925,8 @@
           "source": "交付/地块/水晶集市_候选方案/02_建筑.blend",
           "sourceSha256": "59324c77a76bbd1baa5902828b6e1a46443463065beac42edd1b0d2ab917abdf",
           "path": "res://assets/art/models/origami/crystal-market/building.glb",
-          "sha256": "be5816050886fdbc33a452e775a51e0b735c00cbda5464adfbe37cd9cfdd5f5b",
-          "bytes": 171380,
+          "sha256": "4feb0b139cdac6f56904d65d1fe06d4b4ae7d3f791f8ad33ba38ebba73936a5a",
+          "bytes": 135872,
           "assemblyOffsetBlender": [
             0.0,
             0.008705630898475647,
@@ -1934,14 +1934,14 @@
           ],
           "boundsBlender": {
             "min": [
-              -0.6720235347747803,
-              -0.4999768137931824,
-              0.0
+              -0.8983,
+              -0.5583,
+              -0.0171
             ],
             "max": [
-              0.6720235347747803,
-              0.5173879861831665,
-              1.4800000190734863
+              0.8983,
+              0.5309,
+              1.52
             ]
           },
           "meshObjects": 5,
@@ -1951,8 +1951,8 @@
           "source": "交付/地块/水晶集市_候选方案/03_装饰.blend",
           "sourceSha256": "f437fa90ccb6c59810310b4e87d84075debab30a2ad223b8194e76ae97d7d84a",
           "path": "res://assets/art/models/origami/crystal-market/decoration.glb",
-          "sha256": "99e33090f6335e002ff8febc8b62cdea3083db436aa8b817d498d1fd5aaed7ea",
-          "bytes": 43424,
+          "sha256": "8bc00ea96ffcda250c4991ab7da941e1b9f380a8bb7e79e3f58b9ea3f979d2f4",
+          "bytes": 177188,
           "assemblyOffsetBlender": [
             0.011065781116485596,
             -0.15664267539978027,
@@ -1960,14 +1960,14 @@
           ],
           "boundsBlender": {
             "min": [
-              -0.7942792177200317,
-              -0.7377206087112427,
+              -0.892,
+              -0.6462,
               0.0
             ],
             "max": [
-              0.8164107799530029,
-              0.42443525791168213,
-              1.0012364387512207
+              0.892,
+              0.435,
+              0.8449
             ]
           },
           "meshObjects": 2,
@@ -2171,8 +2171,8 @@
           "source": "交付/地块/天马维加斯/01_地块.blend",
           "sourceSha256": "92edc97b7bc76c2bef6e08aa744916ed5be7c4c90faafecd35fa2facd7930da9",
           "path": "res://assets/art/models/origami/las-pegasus/terrain.glb",
-          "sha256": "f6ca74057e61b8ef796c68719b318e1dc59072d3504eda8c9deeafda08fa4092",
-          "bytes": 13564,
+          "sha256": "f8628a1eec5b3a618e1efa789dde4fa25c9f04936a8000dcdbb0527843a94a7d",
+          "bytes": 5052,
           "assemblyOffsetBlender": [
             0.0,
             0.0,
@@ -2181,12 +2181,12 @@
           "boundsBlender": {
             "min": [
               -1.0,
-              -0.8660253882408142,
-              -0.20000000298023224
+              -0.8660254,
+              -0.2
             ],
             "max": [
               1.0,
-              0.8660253882408142,
+              0.8660254,
               0.0
             ]
           },
@@ -2197,52 +2197,52 @@
           "source": "交付/地块/天马维加斯/02_建筑.blend",
           "sourceSha256": "f3d9e9398cc75984baaf070ad561e3e61147af6633a496285fcab7ae010665a8",
           "path": "res://assets/art/models/origami/las-pegasus/building.glb",
-          "sha256": "ed3a79a942b5ecbeacb969f32406f980a0d210e0c97405c1eec8b2832d5e12c5",
-          "bytes": 1130464,
+          "sha256": "aa7e2de79c1c474685998908a9418e2c153d8db294dd7a9fa413c681a4678af9",
+          "bytes": 143888,
           "assemblyOffsetBlender": [
-            -0.016888558864593506,
-            0.11363780498504639,
-            0.18000000715255737
+            0.0,
+            0.0,
+            0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.6743237972259521,
-              -0.2745967507362366,
-              0.18000000715255737
+              -0.6249276623129845,
+              -0.5049999952316284,
+              0.004500001668930054
             ],
             "max": [
-              0.6405466794967651,
-              0.5018723607063293,
-              1.6340000629425049
+              0.6875528134405613,
+              0.5849999785423279,
+              1.1579999811947346
             ]
           },
-          "meshObjects": 3,
+          "meshObjects": 80,
           "decalMaterials": []
         },
         "decoration": {
           "source": "交付/地块/天马维加斯/03_装饰.blend",
           "sourceSha256": "4eef9ba41cf8336a276c66526d12be6f5b46c5972014fc342a071f96b502c279",
           "path": "res://assets/art/models/origami/las-pegasus/decoration.glb",
-          "sha256": "5cac76853b8c7531670cb46cf212955cf6e7b56fc1c879a6ff3742b4d2512924",
-          "bytes": 437136,
+          "sha256": "16eee0a1fa520e7bfcfddf10cfbea820e9fa62842546fc6fb823363f0fd4c91a",
+          "bytes": 302496,
           "assemblyOffsetBlender": [
-            0.007988452911376953,
-            -0.11069518327713013,
+            0.0,
+            0.0,
             0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.7690161466598511,
-              -0.7677375078201294,
-              0.0
+              -0.9480000138282776,
+              -0.820992112159729,
+              -0.05049999803304672
             ],
             "max": [
-              0.784993052482605,
-              0.5463471412658691,
-              1.5194599628448486
+              0.9480000138282776,
+              0.820992112159729,
+              1.1375000327825546
             ]
           },
-          "meshObjects": 2,
+          "meshObjects": 159,
           "decalMaterials": []
         }
       }
@@ -2261,8 +2261,8 @@
           "source": "交付/地块/天气工厂/01_地块.blend",
           "sourceSha256": "431551ce584b6b667c929dbd3de76c660d5076a0d8eb478db97e6aa96075f489",
           "path": "res://assets/art/models/origami/weather-factory/terrain.glb",
-          "sha256": "1cb03665eeb0392967a934a299ec0f12ce78a1440dd03213e439ee8288432bd2",
-          "bytes": 13540,
+          "sha256": "31b5cd4ec651daf18fa876e385cbc33c204ad4a05e016d2b96c56fb96ebde8fa",
+          "bytes": 5068,
           "assemblyOffsetBlender": [
             0.0,
             0.0,
@@ -2271,12 +2271,12 @@
           "boundsBlender": {
             "min": [
               -1.0,
-              -0.8660253882408142,
-              -0.20000000298023224
+              -0.8660254,
+              -0.2
             ],
             "max": [
               1.0,
-              0.8660253882408142,
+              0.8660254,
               0.0
             ]
           },
@@ -2287,52 +2287,52 @@
           "source": "交付/地块/天气工厂/02_建筑.blend",
           "sourceSha256": "a8bd22d4a359c6702bd38c1bd8df4a17153860317db56a2f4f25cdd6cf22ce44",
           "path": "res://assets/art/models/origami/weather-factory/building.glb",
-          "sha256": "49f9a13bf645ee65f638c01515c224d9e732a9f1596b02ee218c861e41058fcf",
-          "bytes": 2197020,
+          "sha256": "204e7b3c4faeaa67e0af7ccb3ce39878c5b414fdd03d3827af6224a8ce10dd70",
+          "bytes": 192944,
           "assemblyOffsetBlender": [
-            0.05019134283065796,
-            0.14300000667572021,
-            0.25999999046325684
+            0.0,
+            0.0,
+            0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.6449173092842102,
-              -0.2540000081062317,
-              0.25999999046325684
+              -0.7721387892961502,
+              -0.38015952706336975,
+              0.0
             ],
             "max": [
-              0.7452999949455261,
-              0.5400000214576721,
-              1.372499942779541
+              0.7125833183526993,
+              0.5269199907779694,
+              1.2024999521672726
             ]
           },
-          "meshObjects": 1,
+          "meshObjects": 87,
           "decalMaterials": []
         },
         "decoration": {
           "source": "交付/地块/天气工厂/03_装饰.blend",
           "sourceSha256": "e07e10083a491d84c74f31477dc98f9aac9757b8ff3c8f15d65c6195dfebe96f",
           "path": "res://assets/art/models/origami/weather-factory/decoration.glb",
-          "sha256": "a8096093a9c83ccbb6b8b7b4ce53db65bcc34ba147d400da36256f334e21baa7",
-          "bytes": 733092,
+          "sha256": "fdaf820b746025b24d95d4aace661928891d17f53c7d2c1322d71871e83f773d",
+          "bytes": 154592,
           "assemblyOffsetBlender": [
             0.0,
-            -0.09289899468421936,
+            0.0,
             0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.7275999784469604,
-              -0.743798017501831,
-              0.0
+              -0.9480000138282776,
+              -0.820992112159729,
+              -0.08950000256299973
             ],
             "max": [
-              0.7275999784469604,
-              0.5580000281333923,
-              1.0990924835205078
+              0.9480000138282776,
+              0.820992112159729,
+              1.0636999905109406
             ]
           },
-          "meshObjects": 2,
+          "meshObjects": 78,
           "decalMaterials": []
         }
       }
@@ -2350,8 +2350,8 @@
           "source": "交付/地块/云中城/01_地块.blend",
           "sourceSha256": "b7a4d62d029ef074e7cddab4c9f42aab347e873c4a3fe7deb930935332041d04",
           "path": "res://assets/art/models/origami/cloudsdale/terrain.glb",
-          "sha256": "23db1844aaa146828493369b851740be63196f983e6bbc9ed405deb60a65d1b9",
-          "bytes": 13516,
+          "sha256": "1c1daea163843957bd96c70326a71b5b0d8cb080da2d00e8a0212ba8350ae210",
+          "bytes": 5060,
           "assemblyOffsetBlender": [
             0.0,
             0.0,
@@ -2360,12 +2360,12 @@
           "boundsBlender": {
             "min": [
               -1.0,
-              -0.8660253882408142,
-              -0.20000000298023224
+              -0.8660254,
+              -0.2
             ],
             "max": [
               1.0,
-              0.8660253882408142,
+              0.8660254,
               0.0
             ]
           },
@@ -2376,52 +2376,52 @@
           "source": "交付/地块/云中城/02_建筑.blend",
           "sourceSha256": "043832288519f8dd5b5d6969d2951c1d95a32561cfccf2bdf30dcefaf8f0e249",
           "path": "res://assets/art/models/origami/cloudsdale/building.glb",
-          "sha256": "a76497564cc3c3c13fe13c0a7a1774c21623bd141b90a43be324b05bc034d334",
-          "bytes": 1226816,
+          "sha256": "c54561d0a27e2c70300df4594f5559a638bf1391a9c90b5fa33845c8271443c7",
+          "bytes": 312576,
           "assemblyOffsetBlender": [
-            0.00847160816192627,
-            0.062448740005493164,
+            0.0,
+            0.0,
             0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.5798811912536621,
-              -0.27357009053230286,
-              0.0
+              -0.7741909176111221,
+              -0.2512435093522072,
+              0.012000000104308128
             ],
             "max": [
-              0.5968244075775146,
-              0.3984675705432892,
-              1.24399995803833
+              0.6546247005462646,
+              0.5583649277687073,
+              1.2525000274181366
             ]
           },
-          "meshObjects": 1,
+          "meshObjects": 125,
           "decalMaterials": []
         },
         "decoration": {
           "source": "交付/地块/云中城/03_装饰.blend",
           "sourceSha256": "4933ef593825ebf28b08b506b7b963756890be0de9de421a9fee1f8d877ae6d1",
           "path": "res://assets/art/models/origami/cloudsdale/decoration.glb",
-          "sha256": "cbfab36e458b5d47cffbf979428921786de09ad7a86bb0c985ba3aec7a44d8af",
-          "bytes": 1479388,
+          "sha256": "b697447f46c6108aef9e747bb854794629f33e4d2e1b2fe064b4bf749bcd8da1",
+          "bytes": 208820,
           "assemblyOffsetBlender": [
             0.0,
-            -0.08796575665473938,
-            0.007143999915570021
+            0.0,
+            0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.7427670955657959,
-              -0.6482223868370056,
-              0.007143999915570021
+              -0.9480000138282776,
+              -0.820992112159729,
+              -0.011600002646446228
             ],
             "max": [
-              0.7427670955657959,
-              0.47229087352752686,
-              1.1244252920150757
+              0.9480000138282776,
+              0.820992112159729,
+              1.0400000214576721
             ]
           },
-          "meshObjects": 2,
+          "meshObjects": 116,
           "decalMaterials": []
         }
       }
@@ -2531,8 +2531,8 @@
           "source": "交付/地块/彩虹瀑布镇/01_地块.blend",
           "sourceSha256": "468ca9340366e22d2f080a64690e0cd3187d9677b8ac21b53860ed8a4c49046c",
           "path": "res://assets/art/models/origami/rainbow-market/terrain.glb",
-          "sha256": "8d889ebbd59ba26a350016956ff814e694fe44edc6738091f56bf26fb2670f06",
-          "bytes": 13528,
+          "sha256": "e04b69fe990bb7bedce0c318202d3b8d51dc6c3e14779c102777145a362d39dc",
+          "bytes": 5080,
           "assemblyOffsetBlender": [
             0.0,
             0.0,
@@ -2541,12 +2541,12 @@
           "boundsBlender": {
             "min": [
               -1.0,
-              -0.8660253882408142,
-              -0.20000000298023224
+              -0.8660254,
+              -0.2
             ],
             "max": [
               1.0,
-              0.8660253882408142,
+              0.8660254,
               0.0
             ]
           },
@@ -2557,52 +2557,52 @@
           "source": "交付/地块/彩虹瀑布镇/02_建筑.blend",
           "sourceSha256": "46f210948178a6066de27f3ef480e2f3aa1be256e5d9f10c2d5a4e44e06e3ab6",
           "path": "res://assets/art/models/origami/rainbow-market/building.glb",
-          "sha256": "d762284b98165d013e2e96408886d58168b529f37939a235403a6477275abb7e",
-          "bytes": 230876,
+          "sha256": "e5f7fe83cf792e6f632794397af7c331dc8780de01884acd511447899cb7b9bd",
+          "bytes": 63116,
           "assemblyOffsetBlender": [
             0.0,
-            -0.0831499993801117,
-            0.28999999165534973
+            0.0,
+            0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.6152999997138977,
-              -0.5565999746322632,
-              0.28999999165534973
+              -0.7400000095367432,
+              -0.5324999876320362,
+              0.0
             ],
             "max": [
-              0.6152999997138977,
-              0.3902999758720398,
-              1.0429999828338623
+              0.7599999904632568,
+              0.8600000143051147,
+              0.9599999785423279
             ]
           },
-          "meshObjects": 1,
+          "meshObjects": 26,
           "decalMaterials": []
         },
         "decoration": {
           "source": "交付/地块/彩虹瀑布镇/03_装饰.blend",
           "sourceSha256": "27ca8077c42d822b7be9a2141734cadbc45c16f743046f7137b096ed2b2b306a",
           "path": "res://assets/art/models/origami/rainbow-market/decoration.glb",
-          "sha256": "8d43b52fd415aab6d78d6f53680b8e639078ac55f5502469a04656e954fa3666",
-          "bytes": 942968,
+          "sha256": "4d2501892e50ff45c2c1dcf54a0737b86400cf6e4b12738ec0e79567b2dc3c62",
+          "bytes": 153040,
           "assemblyOffsetBlender": [
-            0.004600018262863159,
-            -0.052847445011138916,
+            0.0,
+            0.0,
             0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.7632999420166016,
-              -0.814805269241333,
-              0.0
+              -0.9480000138282776,
+              -0.820992112159729,
+              0.0020000000949949026
             ],
             "max": [
-              0.7724999785423279,
-              0.7091103792190552,
-              1.5643190145492554
+              0.9480000138282776,
+              0.820992112159729,
+              1.172799989581108
             ]
           },
-          "meshObjects": 5,
+          "meshObjects": 85,
           "decalMaterials": []
         }
       }
@@ -2620,8 +2620,8 @@
           "source": "交付/地块/彩虹瀑布/01_地块.blend",
           "sourceSha256": "30ced7b0775afdf65cc6adb6f4d1a5ca254fea674573b0b8c7896c26045b2ef3",
           "path": "res://assets/art/models/origami/rainbow-falls/terrain.glb",
-          "sha256": "9e63ea70dd9bd361b834a927619f5548e2c882167e6434e644ba36e5ff2c93df",
-          "bytes": 13504,
+          "sha256": "31bdac658df87774347ce84fa8436efda1d1e731327c1991ae9c7b7a453e1165",
+          "bytes": 5072,
           "assemblyOffsetBlender": [
             0.0,
             0.0,
@@ -2630,12 +2630,12 @@
           "boundsBlender": {
             "min": [
               -1.0,
-              -0.8660253882408142,
-              -0.20000000298023224
+              -0.8660254,
+              -0.2
             ],
             "max": [
               1.0,
-              0.8660253882408142,
+              0.8660254,
               0.0
             ]
           },
@@ -2646,52 +2646,52 @@
           "source": "交付/地块/彩虹瀑布/02_建筑.blend",
           "sourceSha256": "7cb0a6e3818bdc56514969374aa0bfe6c756d1edcaf3fdfb5fe4c568eb668e8a",
           "path": "res://assets/art/models/origami/rainbow-falls/building.glb",
-          "sha256": "3d4f343a77e81b5de42bcbc9d8d002a088668437d64ad692b7bd1ec9976dea6a",
-          "bytes": 91132,
+          "sha256": "1b6cbcf8902d745e0253ad93c5573446521262b87c7bee63afdbf90c36955428",
+          "bytes": 27892,
           "assemblyOffsetBlender": [
-            -0.012011051177978516,
-            -0.02709484100341797,
+            0.0,
+            0.0,
             0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.7632999420166016,
-              -0.7633000612258911,
+              -0.800000011920929,
+              -0.6566312126815319,
               0.0
             ],
             "max": [
-              0.7392778396606445,
-              0.7091103792190552,
-              1.2000000476837158
+              0.7799999713897705,
+              0.6399999856948853,
+              0.9200000166893005
             ]
           },
-          "meshObjects": 1,
+          "meshObjects": 11,
           "decalMaterials": []
         },
         "decoration": {
           "source": "交付/地块/彩虹瀑布/03_装饰.blend",
           "sourceSha256": "be10a2a057ff520567f57c1956d59a6b0f555e73bf22f38bb01610b23daff0f5",
           "path": "res://assets/art/models/origami/rainbow-falls/decoration.glb",
-          "sha256": "b0e9a5fc5dd68539319da0b4f1bcbe6232656fb8f5b17e1155a243a1a26f3022",
-          "bytes": 546780,
+          "sha256": "c4e786b46f4833bffc9004da3619e8c7bedbf7b0692c2c17fc69395444ec6a29",
+          "bytes": 183724,
           "assemblyOffsetBlender": [
-            0.038437485694885254,
-            -0.08197402954101562,
-            0.009999999776482582
+            0.0,
+            0.0,
+            0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.6956250071525574,
-              -0.8163226842880249,
-              0.009999999776482582
+              -0.9480000138282776,
+              -0.820992112159729,
+              -0.002250000834465027
             ],
             "max": [
-              0.7724999785423279,
-              0.6523746252059937,
-              1.5730082988739014
+              0.9480000138282776,
+              0.820992112159729,
+              1.3044999539852142
             ]
           },
-          "meshObjects": 3,
+          "meshObjects": 90,
           "decalMaterials": []
         }
       }
@@ -2711,8 +2711,8 @@
           "source": "交付/地块/马哈顿_友谊雕像/01_地块.blend",
           "sourceSha256": "09d80328ecc83327656e729185f3f0d54fc484011edb4f8e509d5db3e00699a0",
           "path": "res://assets/art/models/origami/liberty-statue/terrain.glb",
-          "sha256": "d414d5473fc6725d6f5bc3382fcc7fb5326bbe741ae167fb8e7328d81434836c",
-          "bytes": 13608,
+          "sha256": "8aca723e1d672c65e8fce32eff405a2cc69975e23e75a191594774c6483b958c",
+          "bytes": 5072,
           "assemblyOffsetBlender": [
             0.0,
             0.0,
@@ -2721,12 +2721,12 @@
           "boundsBlender": {
             "min": [
               -1.0,
-              -0.8660253882408142,
-              -0.20000000298023224
+              -0.8660254,
+              -0.2
             ],
             "max": [
               1.0,
-              0.8660253882408142,
+              0.8660254,
               0.0
             ]
           },
@@ -2737,52 +2737,52 @@
           "source": "交付/地块/马哈顿_友谊雕像/02_建筑.blend",
           "sourceSha256": "0e514da096b1a92877e1299667e27aded6a9c705d61b25778e613dacfca2e7b7",
           "path": "res://assets/art/models/origami/liberty-statue/building.glb",
-          "sha256": "22eaeb784fee575a9d111a5416a2966eb935587a2041b15d4d55140d002dec9a",
-          "bytes": 256228,
+          "sha256": "bd29beacfcbbcf65f68ebe37a9c424c007e28d0a092132e2b1666ee1e36210e3",
+          "bytes": 152704,
           "assemblyOffsetBlender": [
-            -0.011368781328201294,
-            0.06100000441074371,
-            0.22520437836647034
+            0.0,
+            0.0,
+            0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.5037375688552856,
-              -0.09799998998641968,
-              0.22520437836647034
+              -0.8199999928474426,
+              -0.6399999856948853,
+              0.0
             ],
             "max": [
-              0.48100000619888306,
-              0.2199999988079071,
-              1.7203400135040283
+              0.6899999976158142,
+              0.6750000268220901,
+              1.5175000503659248
             ]
           },
-          "meshObjects": 1,
+          "meshObjects": 75,
           "decalMaterials": []
         },
         "decoration": {
           "source": "交付/地块/马哈顿_友谊雕像/03_装饰.blend",
           "sourceSha256": "e47fb7bd37a3f5b84c69146d841ea71c56c76d2c9496de9a2ebfbe7c65eafbf8",
           "path": "res://assets/art/models/origami/liberty-statue/decoration.glb",
-          "sha256": "14ab10bc64cdf8d3cb96e85845381797a5d165e33d98aed8aeec7106e3b21d43",
-          "bytes": 236664,
+          "sha256": "ff4a19c98a26edae017467adf7bfb4dd6ab44136509f4ac0f10ec2ae0afd08d5",
+          "bytes": 44320,
           "assemblyOffsetBlender": [
-            0.01250004768371582,
-            0.06559999287128448,
+            0.0,
+            0.0,
             0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.6449999809265137,
-              -0.4487999677658081,
-              0.0
+              -0.9480000138282776,
+              -0.820992112159729,
+              0.0020000000949949026
             ],
             "max": [
-              0.6700000762939453,
-              0.5799999833106995,
-              0.6664999723434448
+              0.9480000138282776,
+              0.820992112159729,
+              1.3975000381469727
             ]
           },
-          "meshObjects": 6,
+          "meshObjects": 14,
           "decalMaterials": []
         }
       }
@@ -2794,15 +2794,15 @@
         "高档场所_酒店候选方案",
         "高档场所"
       ],
-      "status": "candidate",
+      "status": "visual-review-pending",
       "sourceReadme": "交付/地块/高档场所_酒店候选方案/README.md",
       "components": {
         "terrain": {
           "source": "交付/地块/高档场所_酒店候选方案/01_地块.blend",
           "sourceSha256": "ff915e0285d27eb003e502e8fcf368200e43aee17aa9dabeb37d402ec037cf9f",
           "path": "res://assets/art/models/origami/hotel-candidate/terrain.glb",
-          "sha256": "61da27f41eacd2c03fe5a5b72d5cfc73576b26f2d94d9c401ff613651020e6f4",
-          "bytes": 13688,
+          "sha256": "5d7ffcf2636c5b784803f30c23ec0d08c0f38bc1691fae78e5b4d39365cc9920",
+          "bytes": 23764,
           "assemblyOffsetBlender": [
             0.0,
             0.0,
@@ -2811,13 +2811,13 @@
           "boundsBlender": {
             "min": [
               -1.0,
-              -0.8660253882408142,
-              -0.20000000298023224
+              -0.866,
+              -0.2
             ],
             "max": [
               1.0,
-              0.8660253882408142,
-              0.0
+              0.866,
+              0.044
             ]
           },
           "meshObjects": 1,
@@ -2827,8 +2827,8 @@
           "source": "交付/地块/高档场所_酒店候选方案/02_建筑.blend",
           "sourceSha256": "d9c40949c5b20b452c4ebda9ef3b51d3c3195af6bf9d51eb2224048980c1d562",
           "path": "res://assets/art/models/origami/hotel-candidate/building.glb",
-          "sha256": "36425a52878dfc417c8f2519f851bea2f72c81f7926d207508f7f037f2b30923",
-          "bytes": 1567292,
+          "sha256": "93c78ce16eda322a5e46567abc4a2a72158b8e198344b90058a90b4d9033b933",
+          "bytes": 126324,
           "assemblyOffsetBlender": [
             0.0,
             0.1237500011920929,
@@ -2836,14 +2836,14 @@
           ],
           "boundsBlender": {
             "min": [
-              -0.5184999704360962,
-              -0.3125,
-              0.0
+              -0.6285,
+              -0.465,
+              0.03
             ],
             "max": [
-              0.5184999704360962,
-              0.5600000023841858,
-              1.159999966621399
+              0.6285,
+              0.52,
+              1.27
             ]
           },
           "meshObjects": 2,
@@ -2853,8 +2853,8 @@
           "source": "交付/地块/高档场所_酒店候选方案/03_装饰.blend",
           "sourceSha256": "a5897df19a4e2d8eca7c93c384ab301d5b64659b2ef5a5af6c01670b0fa1f21a",
           "path": "res://assets/art/models/origami/hotel-candidate/decoration.glb",
-          "sha256": "7975698c664fa7155aa038ce8bc05f578475952daa7086b50ce638e30573df97",
-          "bytes": 120860,
+          "sha256": "e27716d9153a11fd7d044082969a42daafb26db5ac8e567ae69459086fd39692",
+          "bytes": 65900,
           "assemblyOffsetBlender": [
             2.9802322387695312e-08,
             -0.02133333683013916,
@@ -2862,14 +2862,14 @@
           ],
           "boundsBlender": {
             "min": [
-              -0.6899999976158142,
-              -0.5986666679382324,
-              0.0
+              -0.856,
+              -0.48,
+              0.0375
             ],
             "max": [
-              0.690000057220459,
-              0.5559999942779541,
-              0.9300000071525574
+              0.806,
+              0.096,
+              0.8878
             ]
           },
           "meshObjects": 4,
@@ -2892,8 +2892,8 @@
           "source": "交付/地块/皇城/01_地块.blend",
           "sourceSha256": "4d81716662ca95f71706ba5aba70991e5599e65edd9b3f9275e997bf66f195e5",
           "path": "res://assets/art/models/origami/canterlot/terrain.glb",
-          "sha256": "cb348e335a25a3f0d3e1700be2bf711566e9f9b58cccebeb580b13a127e8de33",
-          "bytes": 13492,
+          "sha256": "6629bf19d71e894fd5c2de698e8d3e2d6cc70a14fad864692c74d10ea73723e8",
+          "bytes": 5080,
           "assemblyOffsetBlender": [
             0.0,
             0.0,
@@ -2902,12 +2902,12 @@
           "boundsBlender": {
             "min": [
               -1.0,
-              -0.8660253882408142,
-              -0.20000000298023224
+              -0.8660254,
+              -0.2
             ],
             "max": [
               1.0,
-              0.8660253882408142,
+              0.8660254,
               0.0
             ]
           },
@@ -2918,52 +2918,52 @@
           "source": "交付/地块/皇城/02_建筑.blend",
           "sourceSha256": "2934d2f4bbd3eb22642db3c0a9ed3922ec892a40e97e61303180ad1095b4edba",
           "path": "res://assets/art/models/origami/canterlot/building.glb",
-          "sha256": "653377b7ae41c95caca5ac0803e6327cb6f525bf2d41fc9149c0e54d03b71f63",
-          "bytes": 1169708,
+          "sha256": "5da67480e79a7f5d34513ff1bf70964e3004277665eba82a385c6cffc3a2e3c1",
+          "bytes": 153632,
           "assemblyOffsetBlender": [
-            -0.008223176002502441,
-            0.09351910650730133,
-            0.1599999964237213
+            0.0,
+            0.0,
+            0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.6389464139938354,
-              -0.335999995470047,
-              0.1599999964237213
+              -0.7599999904632568,
+              -0.46099998988211155,
+              -0.000999998301267624
             ],
             "max": [
-              0.6225000619888306,
-              0.5230382084846497,
-              1.6979999542236328
+              0.8600000143051147,
+              0.7799999713897705,
+              1.5805999543517828
             ]
           },
-          "meshObjects": 2,
+          "meshObjects": 77,
           "decalMaterials": []
         },
         "decoration": {
           "source": "交付/地块/皇城/03_装饰.blend",
           "sourceSha256": "d9f3e1575be29887f18fa8e6c855af704a7310222cde297d840f3486d57d1c55",
           "path": "res://assets/art/models/origami/canterlot/decoration.glb",
-          "sha256": "f678662a5589399ffe6217957bb55ed78d43e659b0d72d58b34bcccbd9ff14e2",
-          "bytes": 207348,
+          "sha256": "6f59a7a5b1df922e0f282aff6181813dd2ceb7348cbd20cda0ef0e72b541c4e1",
+          "bytes": 123780,
           "assemblyOffsetBlender": [
-            0.03100001811981201,
-            -0.036325812339782715,
+            0.0,
+            0.0,
             0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.6679999828338623,
-              -0.7900000214576721,
+              -0.8799999952316284,
+              -0.8199999928474426,
               0.0
             ],
             "max": [
-              0.7300000190734863,
-              0.7173483967781067,
-              1.6100000143051147
+              0.7799999713897705,
+              0.6180000007152557,
+              0.9674999974668026
             ]
           },
-          "meshObjects": 3,
+          "meshObjects": 59,
           "decalMaterials": []
         }
       }
@@ -3149,22 +3149,22 @@
     },
     {
       "id": "banquet-candidate",
-      "name": "宴会厅_开放剖面候选方案",
+      "name": "坎特洛特皇家露天花园宴会场",
       "aliases": [
         "宴会厅_开放剖面候选方案",
         "宴会厅",
         "CanterlotBanquetHall",
         "坎特洛特宴会厅"
       ],
-      "status": "candidate",
+      "status": "visual-review-pending",
       "sourceReadme": "交付/地块/宴会厅_开放剖面候选方案/README.md",
       "components": {
         "terrain": {
           "source": "交付/地块/宴会厅_开放剖面候选方案/01_地块.blend",
           "sourceSha256": "23bfd75427df6236d69bc29f87e194cc3b58a5799d0fef5de69ff12e446a10e9",
           "path": "res://assets/art/models/origami/banquet-candidate/terrain.glb",
-          "sha256": "9545639fbf514728a3e3b7fb43ee7d281588b25e35c4a49a1e4fd97aa481c0ff",
-          "bytes": 13712,
+          "sha256": "ad6d03b74489a66a67e44f6c21c4c34b9f85deaf9a8a6f7b4729fd4ca7d21fa4",
+          "bytes": 34824,
           "assemblyOffsetBlender": [
             0.0,
             0.0,
@@ -3173,13 +3173,13 @@
           "boundsBlender": {
             "min": [
               -1.0,
-              -0.8660253882408142,
-              -0.20000000298023224
+              -0.866,
+              -0.2
             ],
             "max": [
               1.0,
-              0.8660253882408142,
-              0.0
+              0.866,
+              0.211
             ]
           },
           "meshObjects": 1,
@@ -3189,8 +3189,8 @@
           "source": "交付/地块/宴会厅_开放剖面候选方案/02_建筑.blend",
           "sourceSha256": "1f0cb81585baf361fe64389e870a8fcbd6346a7755d51d92fb949fbdaf0d3605",
           "path": "res://assets/art/models/origami/banquet-candidate/building.glb",
-          "sha256": "1956227225030712a8b4a275d8d2fc453534026afed8c794f7b88ea0ff45f8ca",
-          "bytes": 2103864,
+          "sha256": "b3c3f88d23540ff29416e9c0e6ea7eafe96aa2ebab93e5499bbfd153785d7110",
+          "bytes": 166672,
           "assemblyOffsetBlender": [
             0.039069026708602905,
             0.09703600406646729,
@@ -3198,14 +3198,14 @@
           ],
           "boundsBlender": {
             "min": [
-              -0.6398619413375854,
-              -0.36799997091293335,
-              0.11999999731779099
+              -0.8171,
+              -0.5968,
+              0.0
             ],
             "max": [
-              0.7179999947547913,
-              0.5620719790458679,
-              1.369999885559082
+              0.8171,
+              0.6479,
+              1.51
             ]
           },
           "meshObjects": 5,
@@ -3215,8 +3215,8 @@
           "source": "交付/地块/宴会厅_开放剖面候选方案/03_装饰.blend",
           "sourceSha256": "fecac45a1a1024074bafca82724bca54b16a311c392df8de7e7d54eabdf32f20",
           "path": "res://assets/art/models/origami/banquet-candidate/decoration.glb",
-          "sha256": "559f7635e7ccccd87a57e5a8adb5b4f2d3d05ce0acd498673f39017c1e48e74c",
-          "bytes": 940500,
+          "sha256": "9f5bc089f6a2c23bbe10c30d9300a9f2bff0e80cd14e83fa8456419ee0324882",
+          "bytes": 296528,
           "assemblyOffsetBlender": [
             0.0,
             -0.033799976110458374,
@@ -3224,14 +3224,14 @@
           ],
           "boundsBlender": {
             "min": [
-              -0.6000000238418579,
-              -0.6166000366210938,
-              0.0
+              -0.8162,
+              -0.6562,
+              0.0148
             ],
             "max": [
-              0.6000000238418579,
-              0.549000084400177,
-              0.9300000071525574
+              0.8162,
+              0.552,
+              1.2737
             ]
           },
           "meshObjects": 5,
@@ -3253,8 +3253,8 @@
           "source": "交付/地块/狮鹫岩/01_地块.blend",
           "sourceSha256": "0669eda190c642e5e33e35d8b51c1ffcc2280352a684dfb50cdbdd24253a84e9",
           "path": "res://assets/art/models/origami/griffonstone/terrain.glb",
-          "sha256": "d2d55108fecc63a8596939ed4e7ab96347eba54f5d6234044b8cb4f084d09e9b",
-          "bytes": 13516,
+          "sha256": "f38b2c712a14f6dacd0c9e85fc5b9eba292c1892adc1e421c693f4e8031fa7ae",
+          "bytes": 5084,
           "assemblyOffsetBlender": [
             0.0,
             0.0,
@@ -3263,12 +3263,12 @@
           "boundsBlender": {
             "min": [
               -1.0,
-              -0.8660253882408142,
-              -0.20000000298023224
+              -0.8660254,
+              -0.2
             ],
             "max": [
               1.0,
-              0.8660253882408142,
+              0.8660254,
               0.0
             ]
           },
@@ -3279,52 +3279,52 @@
           "source": "交付/地块/狮鹫岩/02_建筑.blend",
           "sourceSha256": "fa7697a6151803603b3e9f3019bd4543922cc2c74a0a4363c02a6b77625e6514",
           "path": "res://assets/art/models/origami/griffonstone/building.glb",
-          "sha256": "43cebef81217dcf718f63a690d567f67ca93e3f76d24916caf04e37d756a038d",
-          "bytes": 1010404,
+          "sha256": "3d3743082e2eb0efd0551dbbec1525affc96e1ac273ce079c0bd1a27d5687b13",
+          "bytes": 126868,
           "assemblyOffsetBlender": [
-            -0.062116026878356934,
-            0.028373777866363525,
-            0.14868000149726868
+            0.0,
+            0.0,
+            0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.8334156274795532,
-              -0.4897400140762329,
-              0.14868000149726868
+              -0.7484127879142761,
+              -0.5099999979138374,
+              0.0
             ],
             "max": [
-              0.7091835737228394,
-              0.54648756980896,
-              2.1975998878479004
+              0.7200000286102295,
+              0.5600000023841858,
+              1.5019000470638275
             ]
           },
-          "meshObjects": 2,
+          "meshObjects": 60,
           "decalMaterials": []
         },
         "decoration": {
           "source": "交付/地块/狮鹫岩/03_装饰.blend",
           "sourceSha256": "d245059cd9b5c07332d523ab190be7c3651aa1e7dad5cd5d6495411bc36d3501",
           "path": "res://assets/art/models/origami/griffonstone/decoration.glb",
-          "sha256": "e29ea693e3f2451c0ccf2072b0368699e3a66537eb3914fdb42fc0a107ca51f9",
-          "bytes": 103864,
+          "sha256": "da9d3067ed14fef93e32772bec047ebe3e011c3304bd675132ad3031bd559803",
+          "bytes": 148736,
           "assemblyOffsetBlender": [
-            -0.01298666000366211,
-            -0.13768544793128967,
+            0.0,
+            0.0,
             0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.7610135078430176,
-              -0.7847709059715271,
-              0.0
+              -0.9480000138282776,
+              -0.820992112159729,
+              0.0020000000949949026
             ],
             "max": [
-              0.7350401878356934,
-              0.5094000101089478,
-              0.48500001430511475
+              0.9480000138282776,
+              0.820992112159729,
+              1.361900046467781
             ]
           },
-          "meshObjects": 2,
+          "meshObjects": 82,
           "decalMaterials": []
         }
       }
@@ -3343,8 +3343,8 @@
           "source": "交付/地块/巴尔的马/01_地块.blend",
           "sourceSha256": "c875e8790d49ddd6141583d60c5082ebed93225fb13b61e5b0c214acc42a7bf1",
           "path": "res://assets/art/models/origami/baltimare/terrain.glb",
-          "sha256": "95408daa62d18617494e34cd4d0289f8e4874ef37801bc9b00a6f6873d92ed80",
-          "bytes": 13540,
+          "sha256": "01db0cdd62d8f44f4836a6d4f9b5ed15af083a321d0f286b6026d3ad95e15cc1",
+          "bytes": 5080,
           "assemblyOffsetBlender": [
             0.0,
             0.0,
@@ -3353,12 +3353,12 @@
           "boundsBlender": {
             "min": [
               -1.0,
-              -0.8660253882408142,
-              -0.20000000298023224
+              -0.8660254,
+              -0.2
             ],
             "max": [
               1.0,
-              0.8660253882408142,
+              0.8660254,
               0.0
             ]
           },
@@ -3369,52 +3369,52 @@
           "source": "交付/地块/巴尔的马/02_建筑.blend",
           "sourceSha256": "04e1fbc0ca2a86c142577c3f628fbfe9c5af9e29007cd95f9884d53a4a6e3c3e",
           "path": "res://assets/art/models/origami/baltimare/building.glb",
-          "sha256": "f746364904de8a01bf2718fd192c14b8a4b40c8d995d4f238b9e728bf39fbd9b",
-          "bytes": 630340,
+          "sha256": "71addfef1962cf86aac3d4f8f766bbb61c7aa1a12d6cdc77c48e495e9868bac5",
+          "bytes": 121548,
           "assemblyOffsetBlender": [
-            0.08360004425048828,
-            -0.009326398372650146,
+            0.0,
+            0.0,
             0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.5902999639511108,
-              -0.5789999961853027,
+              -0.7780000269412994,
+              -0.42007751762866974,
               0.0
             ],
             "max": [
-              0.7575000524520874,
-              0.5603471994400024,
-              1.6440000534057617
+              0.8778077811002731,
+              0.7333886474370956,
+              1.3000000193715096
             ]
           },
-          "meshObjects": 3,
+          "meshObjects": 58,
           "decalMaterials": []
         },
         "decoration": {
           "source": "交付/地块/巴尔的马/03_装饰.blend",
           "sourceSha256": "08893c3c5f424db6d2e85f5bc84bd8f3deeb526779f120e8bb2a203c6e8b4880",
           "path": "res://assets/art/models/origami/baltimare/decoration.glb",
-          "sha256": "cb2fef425b315149c6c8f1ab511a0a7b6ac49b5e2ddc754e5c02c1bfa34df5e3",
-          "bytes": 210960,
+          "sha256": "7df5eeacc20517b0790a524c0d01eb13aa8567e829b663c866954e5739acc390",
+          "bytes": 80040,
           "assemblyOffsetBlender": [
-            0.0030232369899749756,
-            0.024987488985061646,
+            0.0,
+            0.0,
             0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.7214535474777222,
-              -0.5009999871253967,
+              -0.9480000138282776,
+              -0.820992112159729,
               0.0
             ],
             "max": [
-              0.7275000214576721,
-              0.55097496509552,
-              1.2400000095367432
+              0.9480000138282776,
+              0.820992112159729,
+              1.089999981224537
             ]
           },
-          "meshObjects": 4,
+          "meshObjects": 40,
           "decalMaterials": []
         }
       }
@@ -3434,8 +3434,8 @@
           "source": "交付/地块/巨龙之地/01_地块.blend",
           "sourceSha256": "dec84173f92f650f864dfeedd266b737ef61d0fec4d3d6914a9dd3f335d8fd7b",
           "path": "res://assets/art/models/origami/dragon-lands/terrain.glb",
-          "sha256": "2c2a3cf575e259affd354714a1d8f415108dba93bde6b03a045ff21018dd199a",
-          "bytes": 13536,
+          "sha256": "1d65942580595a32fdeb00ef998ba7d8fc585ee637acba4fb370d8f62ec15d92",
+          "bytes": 5072,
           "assemblyOffsetBlender": [
             0.0,
             0.0,
@@ -3444,12 +3444,12 @@
           "boundsBlender": {
             "min": [
               -1.0,
-              -0.8660253882408142,
-              -0.20000000298023224
+              -0.8660254,
+              -0.2
             ],
             "max": [
               1.0,
-              0.8660253882408142,
+              0.8660254,
               0.0
             ]
           },
@@ -3460,52 +3460,52 @@
           "source": "交付/地块/巨龙之地/02_建筑.blend",
           "sourceSha256": "88f6f33c35e12f59bb30e57b6dfbbbe852e8aac2369d33499f5169470a8887aa",
           "path": "res://assets/art/models/origami/dragon-lands/building.glb",
-          "sha256": "91034434ecda669b5cb8812dcc00db354ba7fa39c93d0004f1327b659f2d8850",
-          "bytes": 40844,
+          "sha256": "bc927ab1d1110d3ae3d6d0909285be7725f8f7a82ad7d8752d47f40b05f17d59",
+          "bytes": 43748,
           "assemblyOffsetBlender": [
-            -0.012370288372039795,
-            0.09944593906402588,
+            0.0,
+            0.0,
             0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.727358341217041,
-              -0.6103571653366089,
+              -0.8377929031848907,
+              -0.7241963446140289,
               0.0
             ],
             "max": [
-              0.7026177644729614,
-              0.8092490434646606,
-              0.6481056213378906
+              0.8664000034332275,
+              0.8044000267982483,
+              1.0199999809265137
             ]
           },
-          "meshObjects": 1,
+          "meshObjects": 14,
           "decalMaterials": []
         },
         "decoration": {
           "source": "交付/地块/巨龙之地/03_装饰.blend",
           "sourceSha256": "9aaddad7a11e90aaa980fa886602dcded1b9d3ce838cd659d8e3f3e71e20c10c",
           "path": "res://assets/art/models/origami/dragon-lands/decoration.glb",
-          "sha256": "6b0e2aa55c04a79d37b5f2155b53ad5f73ca8d2d01d398aed5669d923fa68be2",
-          "bytes": 80672,
+          "sha256": "778a88a62869da61e07e49af53d845868237d3c4ee0d4bcd0785158b31740119",
+          "bytes": 27468,
           "assemblyOffsetBlender": [
-            0.005000680685043335,
-            -0.10021916031837463,
+            0.0,
+            0.0,
             0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.7699986100196838,
-              -0.8224779367446899,
-              0.0
+              -0.9480000138282776,
+              -0.820992112159729,
+              0.0020000000949949026
             ],
             "max": [
-              0.7799999713897705,
-              0.6220396161079407,
-              0.5411399602890015
+              0.9480000138282776,
+              0.820992112159729,
+              0.8979999981820583
             ]
           },
-          "meshObjects": 3,
+          "meshObjects": 16,
           "decalMaterials": []
         }
       }
@@ -3525,8 +3525,8 @@
           "source": "交付/地块/骏鹰王国/01_地块.blend",
           "sourceSha256": "828c2c635bd1f8e92c4f43a9aa6eb0975ef1edfca452b53e85994fe646d84a13",
           "path": "res://assets/art/models/origami/hippogriff/terrain.glb",
-          "sha256": "79064e25f2314758f312aafb3addaa1ba84f9d029767a7febd315d3de6781d59",
-          "bytes": 13532,
+          "sha256": "57de0a71560149f174f41e1f49c39f23f5aa37ad496f007e2bde18249ca936f1",
+          "bytes": 5068,
           "assemblyOffsetBlender": [
             0.0,
             0.0,
@@ -3535,12 +3535,12 @@
           "boundsBlender": {
             "min": [
               -1.0,
-              -0.8660253882408142,
-              -0.20000000298023224
+              -0.8660254,
+              -0.2
             ],
             "max": [
               1.0,
-              0.8660253882408142,
+              0.8660254,
               0.0
             ]
           },
@@ -3551,52 +3551,52 @@
           "source": "交付/地块/骏鹰王国/02_建筑.blend",
           "sourceSha256": "5fbeee1e76850d40dcdb4261fb133b3c3b0cbd52657fa608e905c7da825962a9",
           "path": "res://assets/art/models/origami/hippogriff/building.glb",
-          "sha256": "7b0d301b24417b1f1769ab946f06ba18f738a91b851f2918215d891966911763",
-          "bytes": 119048,
+          "sha256": "f566df522691b65839ad99a1339c8f88d81d18ad913aa9abb143931fd06cda7d",
+          "bytes": 65492,
           "assemblyOffsetBlender": [
-            0.04074499011039734,
-            0.034740567207336426,
-            0.03150000050663948
+            0.0,
+            0.0,
+            0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.262580007314682,
-              -0.3845188617706299,
-              0.03150000050663948
+              -0.765000008046627,
+              -0.759570587426424,
+              0.001999998465180397
             ],
             "max": [
-              0.3440699875354767,
-              0.45399999618530273,
-              1.6019999980926514
+              0.7719999849796295,
+              0.6800000071525574,
+              1.340000033378601
             ]
           },
-          "meshObjects": 1,
+          "meshObjects": 25,
           "decalMaterials": []
         },
         "decoration": {
           "source": "交付/地块/骏鹰王国/03_装饰.blend",
           "sourceSha256": "f25ae73a00c7af28acf5a87d9af0881a5edd90f08baa938a24b9a550a86580a2",
           "path": "res://assets/art/models/origami/hippogriff/decoration.glb",
-          "sha256": "21e1a3d81277c9a715573f7b7bec4351913a2b85720b9b590d7776fb48299026",
-          "bytes": 556820,
+          "sha256": "fa25fc75caadf684cd72528d8b87bf12018b4074f55a1dd00148bb0245ee5540",
+          "bytes": 106804,
           "assemblyOffsetBlender": [
-            -0.04337644577026367,
-            -0.045922279357910156,
+            0.0,
+            0.0,
             0.0
           ],
           "boundsBlender": {
             "min": [
-              -0.7693750858306885,
-              -0.7686001062393188,
-              0.0
+              -0.9480000138282776,
+              -0.8400000035762787,
+              0.0020000000949949026
             ],
             "max": [
-              0.6826221942901611,
-              0.6767555475234985,
-              1.4600471258163452
+              0.9480000138282776,
+              0.820992112159729,
+              1.5089999996125698
             ]
           },
-          "meshObjects": 3,
+          "meshObjects": 48,
           "decalMaterials": []
         }
       }

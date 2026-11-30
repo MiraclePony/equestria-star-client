@@ -277,6 +277,7 @@ public partial class CharacterSelectScreen : Control
         }
 
         _currentIndex = Math.Clamp(_currentIndex, 0, Math.Max(0, _cards.Count - 1));
+        SyncRingBuildOptions();
         UpdateCarouselLayout();
         Callable.From(SnapToCurrentImmediate).CallDeferred();
     }
@@ -298,6 +299,7 @@ public partial class CharacterSelectScreen : Control
                 _randomLocked = false;
                 _pendingCharacterId = null;
                 SelectIndex(selectedIndex, false);
+                SyncRingConfirmMount(selectedIndex);
             }
         }
         else if (!_selectionInitialized)
@@ -325,6 +327,7 @@ public partial class CharacterSelectScreen : Control
         {
             var occupancy = CharacterSelectionModel.GetOccupancy(_room, _options[index].CharacterId, CurrentUserId);
             _cards[index].SetOccupied(occupancy.IsSelectedByOther);
+            SyncRingOccupancy(index, occupancy.IsSelectedByOther);
         }
     }
 
@@ -462,6 +465,7 @@ public partial class CharacterSelectScreen : Control
         {
             case CharacterConfirmAction.LockRandom:
                 _randomLocked = true;
+                SyncRingConfirmMount(_currentIndex);
                 UpdateSelectionUi();
                 break;
             case CharacterConfirmAction.SubmitCharacter when option.CharacterId.HasValue:
@@ -627,6 +631,18 @@ public partial class CharacterSelectScreen : Control
             return;
         }
 
+        if (_ringStage != null && _options.Count > 1)
+        {
+            var wrapped = (_currentIndex + direction) % _options.Count;
+            if (wrapped < 0)
+            {
+                wrapped += _options.Count;
+            }
+
+            SelectIndex(wrapped, true);
+            return;
+        }
+
         SelectIndex(_currentIndex + direction, true);
     }
 
@@ -638,6 +654,7 @@ public partial class CharacterSelectScreen : Control
         }
 
         _currentIndex = Math.Clamp(index, 0, _cards.Count - 1);
+        SyncRingSelection(_currentIndex, animate);
         UpdateCardVisuals();
         UpdateSelectionUi();
         if (animate)
@@ -750,8 +767,18 @@ public partial class CharacterSelectScreen : Control
     private void UpdateNavigationButtons()
     {
         var locked = IsCarouselLocked() || _cards.Count == 0;
-        _leftButton.Disabled = locked || _currentIndex <= 0;
-        _rightButton.Disabled = locked || _currentIndex >= _cards.Count - 1;
+        if (_ringStage != null)
+        {
+            _leftButton.Disabled = locked || _cards.Count <= 1;
+            _rightButton.Disabled = locked || _cards.Count <= 1;
+        }
+        else
+        {
+            _leftButton.Disabled = locked || _currentIndex <= 0;
+            _rightButton.Disabled = locked || _currentIndex >= _cards.Count - 1;
+        }
+
+        SyncRingLockState();
     }
 
     private bool IsCarouselLocked()

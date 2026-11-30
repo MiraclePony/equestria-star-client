@@ -103,17 +103,37 @@ public partial class App : Control
     public void ShowGame()
     {
         _footer.Visible = false;
+        // 若从选角页进入对局，携带已选角色 code（实例化对应 3D 木雕角色模型）播放“热气球起飞入云 → 加载 → 穿云降落棋盘”过程动画。
+        var transitionCharCode = "";
+        var transitionCharName = "";
+        Texture2D? previousShot = null;
+        var playBalloonTransition = false;
+        if (_currentScreen is CharacterSelectScreen selectScreen && BalloonLoadingTransition.CanPlay(this))
+        {
+            playBalloonTransition = true;
+            transitionCharCode = selectScreen.TransitionCharacterCode;
+            transitionCharName = selectScreen.TransitionCharacterName;
+            previousShot = PageTurn.CaptureScreen(this);
+        }
+
         var screen = SwitchTo<GameScreen>(_gameScene);
         screen.Start();
+
+        if (playBalloonTransition)
+        {
+            BalloonLoadingTransition.Play(this, screen, previousShot, transitionCharCode, transitionCharName);
+        }
     }
 
     /// <summary>立体书页面对应的书本背景（null = 不是书页，比如对局画面）。</summary>
-    private static string? BookBackground(Node? screen) => screen switch
+    private string? BookBackground(Node? screen) => screen switch
     {
         LoginScreen or RegisterScreen => "login",
         LobbyScreen => "lobby",
         RoomScreen => "room",
-        CharacterSelectScreen => ResourceLoader.Exists("res://assets/art/ui/entry_book/bg/select.png") ? "select" : "lobby",
+        CharacterSelectScreen => CharacterRingStage.CanRun(this)
+            ? "select3d"
+            : (ResourceLoader.Exists("res://assets/art/ui/entry_book/bg/select.png") ? "select" : "lobby"),
         _ => null
     };
 

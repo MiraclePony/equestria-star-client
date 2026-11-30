@@ -33,17 +33,17 @@
       ]
     },
     "friendship-school": {
-      "fingerprint": "edcd60caae338d0c58574ac354f330b7a07b15cbd28cb81b9fcaa4405e8526bf:ade3d9422a439816f696116171c765b33e20e4280c7a9ece3d47dfd8ce1fc45d:52e006147dd765e70da5428dbcae80a5a566e2dc88f0451ac66029f169a8d482",
-      "contentScale": 0.76,
+      "fingerprint": "ed9568aaf67c092661b024915f4da7abeae2868de4104b7484134298a1a5eb6e:2820604463bd5da42cea1ec8a78feecab8f3a60f5d6af1e17c18eaaeadc314af:3106157896567073e98726783c7145a6a3245d5103bbe5b66652f44a27d1286f",
+      "contentScale": 1,
       "contentOffsetArt": [
         0,
         0,
         0
       ],
       "anchorArt": [
-        -5.6563128e-09,
-        0,
-        0.54
+        0.0,
+        0.0,
+        0.58
       ]
     },
     "rainbow-house": {
@@ -187,7 +187,7 @@
       ]
     },
     "crystal-castle": {
-      "fingerprint": "a47bf0e05c72599d2072dd3a674f6c398d8a21c03e4414d4923cd765c3a5feab:1d5a29cb797dfd0557d5d1297f9750ee639f004e8e43365b81278b0d5c4ac802:3eb12051d81f45394b810135d0ad38b217d0b7d5ba8ca11a4887940077b7bd00",
+      "fingerprint": "5ab743c5fe829640e00473add34030b57ac2cda3928a991a658d54a32b495136:5cb616ba90930e62247696f7ddee6b8c6dd959550dacdc092129d41e1d45e2f4:842207f87f6f3869a981fd24e74c715178875c3e9fcf0929aa7c55d1b312370e",
       "contentScale": 1,
       "contentOffsetArt": [
         0,
@@ -195,23 +195,23 @@
         0
       ],
       "anchorArt": [
-        -5.0278324e-09,
-        0,
-        0.48
+        0.0,
+        0.0,
+        0.54
       ]
     },
     "crystal-empire": {
-      "fingerprint": "c4065ce81d1a6f274a5a228fd1ae4fa2915957689a9a1476ce7643dee71b856d:eb1e8b81c9706410413f1a8964cb347a566d1b7120b3cd422d28bc1e5d2a59a6:8a17c109849444445fdaa544b34305288c3429f76714577dedf8893e5fae36cf",
-      "contentScale": 0.52,
+      "fingerprint": "9a7eff7f107903169bcaed48d0c33b5f3c8f198e0f62adf7b1cc13ad5c795962:1edd2d03b4df2f816a8f1420e082178564f8ff62a795a0279251bbf8ea4bab9f:063472d0e4a85047bd88c7ee78636cc6ec75f70ebaabcdcd0f7f2bfd0409b2c7",
+      "contentScale": 1,
       "contentOffsetArt": [
-        -0.05000001,
         0,
-        -0.086602546
+        0,
+        0
       ],
       "anchorArt": [
-        0.27000004,
-        0,
-        0.46765375
+        0.0,
+        0.0,
+        0.56
       ]
     },
     "crystal-stadium": {
@@ -229,21 +229,7 @@
       ]
     },
     "griffonstone": {
-      "fingerprint": "43cebef81217dcf718f63a690d567f67ca93e3f76d24916caf04e37d756a038d:e29ea693e3f2451c0ccf2072b0368699e3a66537eb3914fdb42fc0a107ca51f9:d2d55108fecc63a8596939ed4e7ab96347eba54f5d6234044b8cb4f084d09e9b",
-      "contentScale": 0.64,
-      "contentOffsetArt": [
-        0,
-        0,
-        0
-      ],
-      "anchorArt": [
-        -5.6563128e-09,
-        0,
-        0.54
-      ]
-    },
-    "liberty-statue": {
-      "fingerprint": "22eaeb784fee575a9d111a5416a2966eb935587a2041b15d4d55140d002dec9a:14ab10bc64cdf8d3cb96e85845381797a5d165e33d98aed8aeec7106e3b21d43:d414d5473fc6725d6f5bc3382fcc7fb5326bbe741ae167fb8e7328d81434836c",
+      "fingerprint": "3d3743082e2eb0efd0551dbbec1525affc96e1ac273ce079c0bd1a27d5687b13:da9d3067ed14fef93e32772bec047ebe3e011c3304bd675132ad3031bd559803:f38b2c712a14f6dacd0c9e85fc5b9eba292c1892adc1e421c693f4e8031fa7ae",
       "contentScale": 1,
       "contentOffsetArt": [
         0,
@@ -251,9 +237,23 @@
         0
       ],
       "anchorArt": [
-        0.24000002,
+        0.0,
+        0.0,
+        0.58
+      ]
+    },
+    "liberty-statue": {
+      "fingerprint": "bd29beacfcbbcf65f68ebe37a9c424c007e28d0a092132e2b1666ee1e36210e3:ff4a19c98a26edae017467adf7bfb4dd6ab44136509f4ac0f10ec2ae0afd08d5:8aca723e1d672c65e8fce32eff405a2cc69975e23e75a191594774c6483b958c",
+      "contentScale": 1,
+      "contentOffsetArt": [
         0,
-        0.41569218
+        0,
+        0
+      ],
+      "anchorArt": [
+        0.18,
+        0.0,
+        0.46
       ]
     },
     "manehattan-district": {
@@ -285,17 +285,17 @@
       ]
     },
     "canterlot": {
-      "fingerprint": "653377b7ae41c95caca5ac0803e6327cb6f525bf2d41fc9149c0e54d03b71f63:f678662a5589399ffe6217957bb55ed78d43e659b0d72d58b34bcccbd9ff14e2:cb348e335a25a3f0d3e1700be2bf711566e9f9b58cccebeb580b13a127e8de33",
-      "contentScale": 0.88,
+      "fingerprint": "5da67480e79a7f5d34513ff1bf70964e3004277665eba82a385c6cffc3a2e3c1:6f59a7a5b1df922e0f282aff6181813dd2ceb7348cbd20cda0ef0e72b541c4e1:6629bf19d71e894fd5c2de698e8d3e2d6cc70a14fad864692c74d10ea73723e8",
+      "contentScale": 1,
       "contentOffsetArt": [
-        -0.05000001,
         0,
-        -0.086602546
+        0,
+        0
       ],
       "anchorArt": [
-        -0.13976207,
-        0,
-        0.5216
+        -0.1,
+        0.0,
+        0.56
       ]
     },
     "canterlot-market": {
@@ -327,7 +327,7 @@
       ]
     },
     "baltimare": {
-      "fingerprint": "f746364904de8a01bf2718fd192c14b8a4b40c8d995d4f238b9e728bf39fbd9b:cb2fef425b315149c6c8f1ab511a0a7b6ac49b5e2ddc754e5c02c1bfa34df5e3:95408daa62d18617494e34cd4d0289f8e4874ef37801bc9b00a6f6873d92ed80",
+      "fingerprint": "71addfef1962cf86aac3d4f8f766bbb61c7aa1a12d6cdc77c48e495e9868bac5:7df5eeacc20517b0790a524c0d01eb13aa8567e829b663c866954e5739acc390:01db0cdd62d8f44f4836a6d4f9b5ed15af083a321d0f286b6026d3ad95e15cc1",
       "contentScale": 1,
       "contentOffsetArt": [
         0,
@@ -335,27 +335,13 @@
         0
       ],
       "anchorArt": [
-        0.06265259,
-        0,
-        0.47589356
+        -0.04,
+        0.0,
+        0.56
       ]
     },
     "dragon-lands": {
-      "fingerprint": "91034434ecda669b5cb8812dcc00db354ba7fa39c93d0004f1327b659f2d8850:6b0e2aa55c04a79d37b5f2155b53ad5f73ca8d2d01d398aed5669d923fa68be2:2c2a3cf575e259affd354714a1d8f415108dba93bde6b03a045ff21018dd199a",
-      "contentScale": 0.76,
-      "contentOffsetArt": [
-        0,
-        0,
-        0
-      ],
-      "anchorArt": [
-        -0.13976231,
-        0,
-        0.5216
-      ]
-    },
-    "hippogriff": {
-      "fingerprint": "7b0d301b24417b1f1769ab946f06ba18f738a91b851f2918215d891966911763:21e1a3d81277c9a715573f7b7bec4351913a2b85720b9b590d7776fb48299026:79064e25f2314758f312aafb3addaa1ba84f9d029767a7febd315d3de6781d59",
+      "fingerprint": "bc927ab1d1110d3ae3d6d0909285be7725f8f7a82ad7d8752d47f40b05f17d59:778a88a62869da61e07e49af53d845868237d3c4ee0d4bcd0785158b31740119:1d65942580595a32fdeb00ef998ba7d8fc585ee637acba4fb370d8f62ec15d92",
       "contentScale": 1,
       "contentOffsetArt": [
         0,
@@ -363,9 +349,23 @@
         0
       ],
       "anchorArt": [
-        0.07048419,
+        -0.14,
+        0.0,
+        0.54
+      ]
+    },
+    "hippogriff": {
+      "fingerprint": "f566df522691b65839ad99a1339c8f88d81d18ad913aa9abb143931fd06cda7d:fa25fc75caadf684cd72528d8b87bf12018b4074f55a1dd00148bb0245ee5540:57de0a71560149f174f41e1f49c39f23f5aa37ad496f007e2bde18249ca936f1",
+      "contentScale": 1,
+      "contentOffsetArt": [
         0,
-        0.5353803
+        0,
+        0
+      ],
+      "anchorArt": [
+        -0.08,
+        0.0,
+        0.56
       ]
     },
     "appleloosa": {
@@ -397,73 +397,73 @@
       ]
     },
     "rainbow-market": {
-      "fingerprint": "d762284b98165d013e2e96408886d58168b529f37939a235403a6477275abb7e:8d43b52fd415aab6d78d6f53680b8e639078ac55f5502469a04656e954fa3666:8d889ebbd59ba26a350016956ff814e694fe44edc6738091f56bf26fb2670f06",
-      "contentScale": 0.52,
-      "contentOffsetArt": [
-        -0.05000001,
-        0,
-        -0.086602546
-      ],
-      "anchorArt": [
-        0.27000004,
-        0,
-        0.46765375
-      ]
-    },
-    "rainbow-falls": {
-      "fingerprint": "3d4f343a77e81b5de42bcbc9d8d002a088668437d64ad692b7bd1ec9976dea6a:b0e9a5fc5dd68539319da0b4f1bcbe6232656fb8f5b17e1155a243a1a26f3022:9e63ea70dd9bd361b834a927619f5548e2c882167e6434e644ba36e5ff2c93df",
-      "contentScale": 0.52,
-      "contentOffsetArt": [
-        0.1,
-        0,
-        5.4186042e-09
-      ],
-      "anchorArt": [
-        -0.54,
-        0,
-        -2.9260462e-08
-      ]
-    },
-    "las-pegasus": {
-      "fingerprint": "ed3a79a942b5ecbeacb969f32406f980a0d210e0c97405c1eec8b2832d5e12c5:5cac76853b8c7531670cb46cf212955cf6e7b56fc1c879a6ff3742b4d2512924:f6ca74057e61b8ef796c68719b318e1dc59072d3504eda8c9deeafda08fa4092",
-      "contentScale": 0.52,
-      "contentOffsetArt": [
-        -0.05000001,
-        0,
-        -0.086602546
-      ],
-      "anchorArt": [
-        -0.12423293,
-        0,
-        0.46364442
-      ]
-    },
-    "weather-factory": {
-      "fingerprint": "49f9a13bf645ee65f638c01515c224d9e732a9f1596b02ee218c861e41058fcf:a8096093a9c83ccbb6b8b7b4ce53db65bcc34ba147d400da36256f334e21baa7:1cb03665eeb0392967a934a299ec0f12ce78a1440dd03213e439ee8288432bd2",
-      "contentScale": 0.76,
-      "contentOffsetArt": [
-        -0.05000001,
-        0,
-        -0.086602546
-      ],
-      "anchorArt": [
-        0.07048419,
-        0,
-        0.5353803
-      ]
-    },
-    "cloudsdale": {
-      "fingerprint": "a76497564cc3c3c13fe13c0a7a1774c21623bd141b90a43be324b05bc034d334:cbfab36e458b5d47cffbf979428921786de09ad7a86bb0c985ba3aec7a44d8af:23db1844aaa146828493369b851740be63196f983e6bbc9ed405deb60a65d1b9",
-      "contentScale": 0.94,
+      "fingerprint": "e5f7fe83cf792e6f632794397af7c331dc8780de01884acd511447899cb7b9bd:4d2501892e50ff45c2c1dcf54a0737b86400cf6e4b12738ec0e79567b2dc3c62:e04b69fe990bb7bedce0c318202d3b8d51dc6c3e14779c102777145a362d39dc",
+      "contentScale": 1,
       "contentOffsetArt": [
         0,
         0,
         0
       ],
       "anchorArt": [
-        -5.6563128e-09,
+        -0.22,
+        0.0,
+        0.56
+      ]
+    },
+    "rainbow-falls": {
+      "fingerprint": "1b6cbcf8902d745e0253ad93c5573446521262b87c7bee63afdbf90c36955428:c4e786b46f4833bffc9004da3619e8c7bedbf7b0692c2c17fc69395444ec6a29:31bdac658df87774347ce84fa8436efda1d1e731327c1991ae9c7b7a453e1165",
+      "contentScale": 1,
+      "contentOffsetArt": [
         0,
+        0,
+        0
+      ],
+      "anchorArt": [
+        -0.26,
+        0.0,
         0.54
+      ]
+    },
+    "las-pegasus": {
+      "fingerprint": "aa7e2de79c1c474685998908a9418e2c153d8db294dd7a9fa413c681a4678af9:16eee0a1fa520e7bfcfddf10cfbea820e9fa62842546fc6fb823363f0fd4c91a:f8628a1eec5b3a618e1efa789dde4fa25c9f04936a8000dcdbb0527843a94a7d",
+      "contentScale": 1,
+      "contentOffsetArt": [
+        0,
+        0,
+        0
+      ],
+      "anchorArt": [
+        0.0,
+        0.0,
+        0.6
+      ]
+    },
+    "weather-factory": {
+      "fingerprint": "204e7b3c4faeaa67e0af7ccb3ce39878c5b414fdd03d3827af6224a8ce10dd70:fdaf820b746025b24d95d4aace661928891d17f53c7d2c1322d71871e83f773d:31b5cd4ec651daf18fa876e385cbc33c204ad4a05e016d2b96c56fb96ebde8fa",
+      "contentScale": 1,
+      "contentOffsetArt": [
+        0,
+        0,
+        0
+      ],
+      "anchorArt": [
+        0.04,
+        0.0,
+        0.56
+      ]
+    },
+    "cloudsdale": {
+      "fingerprint": "c54561d0a27e2c70300df4594f5559a638bf1391a9c90b5fa33845c8271443c7:b697447f46c6108aef9e747bb854794629f33e4d2e1b2fe064b4bf749bcd8da1:1c1daea163843957bd96c70326a71b5b0d8cb080da2d00e8a0212ba8350ae210",
+      "contentScale": 1,
+      "contentOffsetArt": [
+        0,
+        0,
+        0
+      ],
+      "anchorArt": [
+        0.0,
+        0.0,
+        0.52
       ]
     },
     "town-hall": {
@@ -478,6 +478,48 @@
         0.7,
         0,
         0
+      ]
+    },
+    "crystal-market": {
+      "fingerprint": "cc2233006cd4eec2a24c8eda14636c6b69987466fc5be6f0ef165e681d27cdac:4feb0b139cdac6f56904d65d1fe06d4b4ae7d3f791f8ad33ba38ebba73936a5a:8bc00ea96ffcda250c4991ab7da941e1b9f380a8bb7e79e3f58b9ea3f979d2f4",
+      "contentScale": 1,
+      "contentOffsetArt": [
+        0,
+        0,
+        0
+      ],
+      "anchorArt": [
+        0.0,
+        0.0,
+        0.56
+      ]
+    },
+    "hotel-candidate": {
+      "fingerprint": "5d7ffcf2636c5b784803f30c23ec0d08c0f38bc1691fae78e5b4d39365cc9920:93c78ce16eda322a5e46567abc4a2a72158b8e198344b90058a90b4d9033b933:e27716d9153a11fd7d044082969a42daafb26db5ac8e567ae69459086fd39692",
+      "contentScale": 1,
+      "contentOffsetArt": [
+        0,
+        0,
+        0
+      ],
+      "anchorArt": [
+        0.0,
+        0.0,
+        0.58
+      ]
+    },
+    "banquet-candidate": {
+      "fingerprint": "ad6d03b74489a66a67e44f6c21c4c34b9f85deaf9a8a6f7b4729fd4ca7d21fa4:b3c3f88d23540ff29416e9c0e6ea7eafe96aa2ebab93e5499bbfd153785d7110:9f5bc089f6a2c23bbe10c30d9300a9f2bff0e80cd14e83fa8456419ee0324882",
+      "contentScale": 1,
+      "contentOffsetArt": [
+        0,
+        0,
+        0
+      ],
+      "anchorArt": [
+        0.0,
+        0.0,
+        0.44
       ]
     }
   },

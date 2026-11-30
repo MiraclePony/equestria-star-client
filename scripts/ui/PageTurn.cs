@@ -32,6 +32,8 @@ public partial class PageTurn : Control
     {
         "login" => (838f, 52f, 1838f),
         "select" => (734f, 60f, 1830f),
+        // 3D 选角舞台初始正俯视时，平放精装书居中铺满画面（书脊 x=960，左右页缘约 155..1765），翻页落地零跳切！
+        "select3d" => (960f, 155f, 1765f),
         _ => (742f, 52f, 1840f)
     };
 
