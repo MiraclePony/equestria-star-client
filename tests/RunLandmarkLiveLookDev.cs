@@ -4,6 +4,7 @@ using System.Text.Json;
 using System.Threading.Tasks;
 using EquestriaStar.Api;
 using EquestriaStar.Game.Map;
+using EquestriaStar.Game.Map.VisualRuntime;
 using Godot;
 
 /// <summary>
@@ -46,6 +47,18 @@ public partial class RunLandmarkLiveLookDev : SceneTree
             Root.AddChild(stage);
             stage.AddChild(loadResult.Instance);
 
+            MapVisualRuntime? runtime = null;
+            if (System.Environment.GetEnvironmentVariable("LANDMARK_LOOKDEV_DELIGHTS") == "1")
+            {
+                var rtScene = GD.Load<PackedScene>("res://scenes/game/map/visual_runtime/MapVisualRuntime.tscn");
+                if (rtScene != null)
+                {
+                    runtime = rtScene.Instantiate<MapVisualRuntime>();
+                    stage.AddChild(runtime);
+                    runtime.AttachMap(loadResult.Instance);
+                }
+            }
+
             var cam = new Camera3D
             {
                 Name = "LookDevCam",
@@ -80,6 +93,55 @@ public partial class RunLandmarkLiveLookDev : SceneTree
                 cam.LookAt(target, Vector3.Up);
                 cam.Size = 2.05f;
                 await Capture(Path.Combine(outDir, $"live_p9_{code}.png"));
+            }
+
+            if (runtime != null)
+            {
+                runtime.AdvanceForTesting(0.75);
+                runtime.TriggerTrainWhistleForTesting(0);
+                runtime.TriggerTrainWhistleForTesting(0); // combo 2 -> rainbow steam!
+                runtime.AdvanceForTesting(0.18);
+                var trainPos = runtime.DelightsSnapshot.FirstTrainPosition;
+                cam.GlobalPosition = trainPos + new Vector3(0f, 0.14f, 0f) + closeDir * 7.5f;
+                cam.LookAt(trainPos + new Vector3(0f, 0.14f, 0f), Vector3.Up);
+                cam.Size = 1.95f;
+                await Capture(Path.Combine(outDir, "live_train_whistle.png"));
+
+                // Showcase 2: Ponyville signature 3D toys (Cupcake + Apples + Gold Coins + Steam!)
+                runtime.TriggerCellEasterEgg("A13", "方糖屋", null);
+                runtime.TriggerCellEasterEgg("A4", "甜苹果园", null);
+                runtime.TriggerCellEasterEgg("A9", "集市", null);
+                runtime.TriggerCellEasterEgg("A15", "小马谷火车站", new[] { "STATION" });
+                runtime.AdvanceForTesting(0.22);
+                var a9 = loadResult.Contract.Anchors["A9"].CellTransform.Origin;
+                cam.GlobalPosition = a9 + new Vector3(0.25f, 0.30f, 0.25f) + closeDir * 8.5f;
+                cam.LookAt(a9 + new Vector3(0.25f, 0.30f, 0.25f), Vector3.Up);
+                cam.Size = 2.65f;
+                await Capture(Path.Combine(outDir, "live_delight_ponyville_toys.png"));
+
+                // Showcase 3: Weather Factory 3D Origami Rainbow Arch + Crystal Empire floating Crystal Heart & Magic Ring!
+                runtime.TriggerCellEasterEgg("L7", "天气工厂", null);
+                runtime.TriggerCellEasterEgg("C10", "水晶帝国", null);
+                runtime.TriggerBirdForTesting(0);
+                runtime.AdvanceForTesting(0.22);
+                var l7 = loadResult.Contract.Anchors["L7"].CellTransform.Origin;
+                var c10 = loadResult.Contract.Anchors["C10"].CellTransform.Origin;
+                var midSky = (l7 + c10) * 0.5f + new Vector3(0f, 0.35f, 0f);
+                cam.GlobalPosition = midSky + closeDir * 9.0f;
+                cam.LookAt(midSky, Vector3.Up);
+                cam.Size = 3.25f;
+                await Capture(Path.Combine(outDir, "live_delight_weather_crystal.png"));
+
+                // Showcase 4: Origami Paper Sailboat hopping with hex water ripple + splash droplets!
+                runtime.TriggerSailboatForTesting(0);
+                runtime.AdvanceForTesting(0.18);
+                var boatPos = runtime.DelightsSnapshot.FirstSailboatPosition;
+                cam.GlobalPosition = boatPos + new Vector3(0f, 0.15f, 0f) + closeDir * 7.5f;
+                cam.LookAt(boatPos + new Vector3(0f, 0.15f, 0f), Vector3.Up);
+                cam.Size = 2.15f;
+                await Capture(Path.Combine(outDir, "live_delight_sailboat_ripple.png"));
+
+                runtime.DetachMap();
             }
 
             GD.Print("LANDMARK_LIVE_LOOKDEV_DONE");

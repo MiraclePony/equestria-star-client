@@ -46,6 +46,8 @@ public partial class GameMapScene : Node3D
     private int _loadGeneration;
     private long _contentClickSerial;
     private ulong _lastContentClickFrame = ulong.MaxValue;
+    private Vector2? _lastPointerClickScreen;
+    public bool IdleEasterEggsEnabled { get; set; } = true;
 
     private ApiClient ApiClient => GetNode<ApiClient>("/root/ApiClient");
 
@@ -274,16 +276,47 @@ public partial class GameMapScene : Node3D
         EmitSignal(SignalName.PlayerTokenClicked, playerId);
     }
 
-    private void OnMapPointerClicked(Vector2 screenPosition)
+    public void TriggerIdleCellEasterEgg(long cellId)
     {
-        var serialAtRelease = _contentClickSerial;
-        var releaseFrame = Engine.GetProcessFrames();
-        Callable.From(() => EmitEmptyClickIfUnclaimed(serialAtRelease, releaseFrame)).CallDeferred();
+        if (!IdleEasterEggsEnabled || !GodotObject.IsInstanceValid(_visualRuntime)) return;
+        // If user clicked directly on a passing Origami Mini-Train / Bird above this hex, play its delight first!
+        if (_lastPointerClickScreen.HasValue && TryTriggerWorldRayEasterEgg(_lastPointerClickScreen.Value, allowAmbientSurface: false))
+            return;
+
+        if (_interactionBuilder.CellsById.TryGetValue(cellId, out var cell) && cell.Data != null)
+        {
+            var tags = new List<string>(cell.Data.InteractionTags.Count);
+            foreach (var tag in cell.Data.InteractionTags) tags.Add(tag);
+            _visualRuntime.TriggerCellEasterEgg(cell.Data.CellCode, cell.Data.DisplayName, tags);
+        }
     }
 
-    private void EmitEmptyClickIfUnclaimed(long serialAtRelease, ulong releaseFrame)
+    private bool TryTriggerWorldRayEasterEgg(Vector2 screenPosition, bool allowAmbientSurface)
+    {
+        if (!IdleEasterEggsEnabled || !GodotObject.IsInstanceValid(_visualRuntime) || !GodotObject.IsInstanceValid(_cameraController))
+            return false;
+        var cam = _cameraController.Camera;
+        if (!GodotObject.IsInstanceValid(cam)) return false;
+        var origin = cam.ProjectRayOrigin(screenPosition);
+        var dir = cam.ProjectRayNormal(screenPosition);
+        return _visualRuntime.TryInteractWorldRay(origin, dir, allowAmbientSurface);
+    }
+
+    private void OnMapPointerClicked(Vector2 screenPosition)
+    {
+        _lastPointerClickScreen = screenPosition;
+        var serialAtRelease = _contentClickSerial;
+        var releaseFrame = Engine.GetProcessFrames();
+        Callable.From(() => EmitEmptyClickIfUnclaimed(serialAtRelease, releaseFrame, screenPosition)).CallDeferred();
+    }
+
+    private void EmitEmptyClickIfUnclaimed(long serialAtRelease, ulong releaseFrame, Vector2 screenPosition)
     {
         if (IsInsideTree() && serialAtRelease == _contentClickSerial && _lastContentClickFrame != releaseFrame)
+        {
+            // Check clicking balloons, sailboats, soaring birds, open sea ripples, or outer meadow flowers!
+            TryTriggerWorldRayEasterEgg(screenPosition, allowAmbientSurface: true);
             EmitSignal(SignalName.MapEmptyClicked);
+        }
     }
 }

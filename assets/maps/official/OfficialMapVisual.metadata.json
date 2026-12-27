@@ -8,7 +8,7 @@
   "fixture": "res://tests/fixtures/main-map-20261024.json",
   "fixtureSha256": "980c04b64e3deb71542a7679563df8e70b2545ca19be0daa20556c7a12b6ce44",
   "visualHash": "7f4ad2a83d22c4677d13b9ade367e2a2560f68d9f0e49c2a0e198d8d4f3fd882",
-  "bakedUtc": "2026-11-30T03:45:38.5229641Z",
+  "bakedUtc": "2026-12-26T17:09:46.9104955Z",
   "tool": "EquestriaStar.Internal.MapBaking.StaticMapBaker",
   "railStatus": "reference_draft_not_topology_verified",
   "renderingMethod": "forward_plus",
@@ -31,8 +31,8 @@
     3.025,
     16.980362
   ],
-  "nodeCount": 8267,
-  "meshCount": 4158,
-  "materialCount": 2093,
-  "elapsedMilliseconds": 2306
+  "nodeCount": 8275,
+  "meshCount": 4166,
+  "materialCount": 2098,
+  "elapsedMilliseconds": 3918
 }

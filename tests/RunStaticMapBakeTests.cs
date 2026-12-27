@@ -162,15 +162,39 @@ public partial class RunStaticMapBakeTests : SceneTree
         Root.AddChild(runtime);
         runtime.AttachMap(map);
         var before = runtime.MotionSnapshot;
+        var beforeDelights = runtime.DelightsSnapshot;
         runtime.AdvanceForTesting(0.75);
         var middle = runtime.MotionSnapshot;
         runtime.AdvanceForTesting(0.75);
         var after = runtime.MotionSnapshot;
+        var afterDelights = runtime.DelightsSnapshot;
         Assert(before.DriftTargets > 0 && before.HingeTargets > 0 && before.FlagTargets > 0, "运行层必须识别漂移、植被和旗帜动画目标");
         Assert(before.AnimatedShaderInstances > 0, "运行层必须缓存需要时钟驱动的既有渲染实例");
         Assert(after.TickCount > before.TickCount && after.Clock > before.Clock, "环境动画必须跨帧推进统一时钟");
         Assert(!middle.FirstDriftPosition.IsEqualApprox(after.FirstDriftPosition), "云层或环境漂移必须产生多帧位置变化");
         Assert(!middle.FirstHingeBasis.IsEqualApprox(after.FirstHingeBasis), "植被或旗帜铰链必须产生多帧姿态变化");
+        Assert(beforeDelights.TrainCount >= 2, $"运行层应在平滑铁路上生成巡游折纸小火车，实际 {beforeDelights.TrainCount}");
+        Assert(beforeDelights.SailboatCount >= 3 && beforeDelights.BirdCount >= 6 && beforeDelights.CrystalHeartCount >= 2 && beforeDelights.AmbientEmitterCount >= 6
+            && beforeDelights.CloudCount >= 6 && beforeDelights.ButterflyCount == 4 && beforeDelights.WaveCrestCount >= 4,
+            $"运行层应生成帆船/飞鸟/云朵/柔柔小屋彩蝶(4)/海浪/水晶爱心/地标氛围源，实际 boats={beforeDelights.SailboatCount} birds={beforeDelights.BirdCount} clouds={beforeDelights.CloudCount} butterflies={beforeDelights.ButterflyCount} waves={beforeDelights.WaveCrestCount}");
+        Assert(!beforeDelights.FirstTrainPosition.IsEqualApprox(afterDelights.FirstTrainPosition), "折纸小火车必须沿平滑轨道跨帧前进");
+        Assert(!beforeDelights.FirstSailboatPosition.IsEqualApprox(afterDelights.FirstSailboatPosition), "折纸帆船必须沿海面航线跨帧航行");
+        Assert(!beforeDelights.FirstBirdPosition.IsEqualApprox(afterDelights.FirstBirdPosition), "折纸飞鸟必须跨帧盘旋飞行");
+        Assert(!beforeDelights.FirstButterflyPosition.IsEqualApprox(afterDelights.FirstButterflyPosition), "折纸彩蝶必须沿 8 字花丛路径翩翩起舞");
+        Assert(!beforeDelights.FirstCloudPosition.IsEqualApprox(afterDelights.FirstCloudPosition), "折纸云朵必须跨帧缓慢漂移");
+        Assert(runtime.TriggerCellEasterEgg("A13", "方糖屋", null), "空闲点击方糖屋必须触发折纸回弹与纸杯蛋糕");
+        Assert(runtime.TriggerCellEasterEgg("L7", "天气工厂", null), "空闲点击天气工厂必须触发 3D 彩虹拱");
+        runtime.TriggerTrainWhistleForTesting(0);
+        runtime.TriggerSailboatForTesting(0);
+        runtime.TriggerBirdForTesting(0);
+        runtime.TriggerCloudSunshowerForTesting(0);
+        runtime.TriggerButterflySparkleForTesting(0);
+        runtime.TriggerSeaRippleForTesting();
+        runtime.TriggerMeadowFlowerForTesting();
+        runtime.AdvanceForTesting(0.14);
+        var burstDelights = runtime.DelightsSnapshot;
+        Assert(burstDelights.TotalInteractions >= 9 && burstDelights.ActiveParticles > 0 && burstDelights.ActiveBounces > 0 && burstDelights.ActivePopups > 0,
+            $"触发全套互动彩蛋后必须产生回弹、粒子与 3D 立体书弹出道具，实际 interactions={burstDelights.TotalInteractions} particles={burstDelights.ActiveParticles} popups={burstDelights.ActivePopups}");
         Assert(runtime.Atmosphere?.GradeMaterial != null, "PaperAtmosphere 必须创建 P9 分级材质");
         if (runtime.Atmosphere?.GradeMaterial is { } grade)
         {

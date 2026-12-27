@@ -620,6 +620,7 @@ public partial class GameScreen : Control
         _moveState = PlayerMoveState.LoadingTargets;
         _movableCellIds.Clear();
         _movableTargets.Clear();
+        _mapScene.IdleEasterEggsEnabled = false;
         _mapScene.TokenManager.SetPlayerLifted(_movePlayerId, true);
         _mapScene.SetMovementHighlights(_moveCurrentCellId, _movableCellIds);
         _hudErrorState.Visible = false;
@@ -652,6 +653,7 @@ public partial class GameScreen : Control
         _moveState = PlayerMoveState.LoadingTargets;
         _movableCellIds.Clear();
         _movableTargets.Clear();
+        _mapScene.IdleEasterEggsEnabled = false;
         _mapScene.TokenManager.SetPlayerLifted(_movePlayerId, true);
         _mapScene.SetMovementHighlights(_moveCurrentCellId, _movableCellIds);
         _hud.SetRailwaySelecting(true);
@@ -739,6 +741,7 @@ public partial class GameScreen : Control
         if (GodotObject.IsInstanceValid(_mapScene))
         {
             _mapScene.ClearMovementHighlights();
+            _mapScene.IdleEasterEggsEnabled = true;
         }
 
         _movableCellIds.Clear();
@@ -2342,6 +2345,13 @@ public partial class GameScreen : Control
         if (_moveState is PlayerMoveState.LoadingTargets or PlayerMoveState.SelectingTarget)
         {
             ExitMoveMode();
+            return;
+        }
+
+        // 空闲态浏览棋盘：触发折纸地标 Q 弹回弹 + 专属折纸粒子彩蛋（完全不干扰正常对局操作）
+        if (_moveState == PlayerMoveState.Idle && GodotObject.IsInstanceValid(_mapScene))
+        {
+            _mapScene.TriggerIdleCellEasterEgg(cellId);
         }
     }
 
